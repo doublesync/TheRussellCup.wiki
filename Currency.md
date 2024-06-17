@@ -33,8 +33,8 @@ Our salary cap rules are pretty straight-forward.
 ### Contract Clauses
 | Type | Requirements |
 |---|---|
-| No Trade Clause | Must be on a supermax contract |
-| No Cut Clause | Must be on supermax/maximum contract |
+| No Trade Clause | Must be on a supermax contract. |
+| No Cut Clause | Must be on supermax/maximum contract. |
 
 ### Team Example
 | Player   | Amount |
