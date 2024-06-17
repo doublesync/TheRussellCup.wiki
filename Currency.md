@@ -24,8 +24,8 @@ Our salary cap rules are pretty straight-forward.
 - There is a total salary cap of **$1,200.**
 
 ### Contract Table
-| Type  |  Amount | Percent |
-|---|---|---|
+| Type  |  Amount |
+|---|---|
 | Minimum  | $150  |
 | Maximum  | $400  |
 | Supermax  | $600  |
