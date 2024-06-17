@@ -19,3 +19,8 @@ There are two different types of currency a player can attain.
 
 # Teams
 Our salary cap rules are pretty straight-forward.
+| Type  |  Amount |
+|---|---|
+| Minimum  | $60  |
+|   |   |
+| Supermax  | $300  |
