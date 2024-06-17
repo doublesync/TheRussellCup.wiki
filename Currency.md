@@ -50,7 +50,7 @@ Contract clauses can be offered with new contracts or extensions.
 | Player 5 | $150 (minimum) |
 
 ### Contract Splits Example
-When contract payouts happen, they are between SP and XP (30/70).
+When contract payouts happen, they are split between SP and XP (30/70).
 
 | Player | Amount | SP | XP |
 |---|---|---|---|
