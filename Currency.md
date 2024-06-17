@@ -43,8 +43,8 @@ Contract clauses can be offered with new contracts or extensions.
 ### Team Example
 | Player   | Amount |
 |----------|--------|
-| Player 1 | $600 |
-| Player 2 | $150 |
-| Player 3 | $150 |
-| Player 4 | $150 |
-| Player 5 | $150 |
+| Player 1 | $600 (supermax) |
+| Player 2 | $150 (minimum) |
+| Player 3 | $150 (minimum) |
+| Player 4 | $150 (minimum) |
+| Player 5 | $150 (minimum) |
