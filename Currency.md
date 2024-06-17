@@ -1,3 +1,4 @@
+# Players
 There are two different types of currency:
 
 - SP
@@ -15,3 +16,6 @@ There are two different types of currency:
 
 **Why don't I earn skill points through my contract?**
 > Our league prioritizes roleplay; so people who provide meaningful and creative storylines will reap the benefits. In general, we are a slow-burn league, so it will take time for your player to find his place here.
+
+# Teams
+Our salary cap rules are pretty straight-forward.
