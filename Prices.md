@@ -20,6 +20,9 @@
 
 > As you can see, you don't want to get too greedy with the attributes. It may be nice to have a bunch of maxed out attributes, but badges are necessary as well. A year's worth of maximum earnings would allow you to buy six hall of fame badges, and one gold badge. Each hall of fame badge cost 15.4% of your potential yearly earnings.
 
+# Tendency Prices
+Tendencies cost 1 Experience Point.
+
 # Mock Career
 This is a five-season career path for a mock player to show you how your career could go as a max earner.
 
