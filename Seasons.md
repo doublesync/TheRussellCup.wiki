@@ -5,4 +5,4 @@ Our league runs off pretty simple standards.
 - A playoff bracket with six qualifying teams (based on regular season and play-in results).
 - Playoff series' are each five games long.
 
-> There may be some other details that fit in here; let me know.
+> There may be some other details that fit in here, so let me know.
