@@ -25,3 +25,4 @@ These are jobs that will pay you SP to complete (to purchase attributes, badges,
     - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
 
 # Non Media Jobs
+These are jobs that will pay you XP to complete (to purchase gear, animations, tendencies, etc.)
