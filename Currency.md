@@ -26,11 +26,15 @@ Our salary cap rules are pretty straight-forward.
 ### Contract Table
 | Type  |  Amount | Percent |
 |---|---|---|
-| Minimum  | $150  | 5% |
-| Maximum  | $400  | 33% |
-| Supermax  | $600  | 50% |
+| Minimum  | $150  |
+| Maximum  | $400  |
+| Supermax  | $600  |
 
 ### Team Examples
-1 Supermax Player: $600
-1 Maximum Player: $400
-3 Minimum Players: $200 (3 * $200)
+| Player   | Amount |
+|----------|--------|
+| Player 1 | $600 |
+| Player 2 | $150 |
+| Player 3 | $150 |
+| Player 4 | $150 |
+| Player 5 | $150 |
