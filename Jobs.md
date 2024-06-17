@@ -13,7 +13,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, badges,
 - Media Creator
 
     - This jobs requires you to create media about ongoing events in the league. There are five different media 
-      companies you can work for.
+      companies you can work for. Job leaders will decide on weekly topics you should base your media on.
 
         - ESPN (anyone can join, mostly for graphics)
         - ESPN+ (quality ESPN members can apply/join)
