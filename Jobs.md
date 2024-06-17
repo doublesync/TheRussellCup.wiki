@@ -21,7 +21,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
         - RealGM (anyone can join, mostly for articles)
         - Uninterrupted (quality RealGM members can apply/join)
 
-    - Media posts can be displayed on our website using [markdown](https://www.markdownguide.org/cheat-sheet/), which has an easy-to-understand syntax. If you have formatted text using Discord, you have used some parts of Markdown.
+    - Media posts can be displayed on our website using [markdown](https://www.markdownguide.org/cheat-sheet/) which has an easy-to-understand syntax. If you have formatted text using Discord, you have used some parts of Markdown.
 
 - Job Leader
     - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
