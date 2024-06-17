@@ -24,11 +24,17 @@ Our salary cap rules are pretty straight-forward.
 - There is a total salary cap of **$1,200.**
 
 ### Contract Table
-| Type  |  Amount |
+| Type  |  Amount | Requirements |
+|---|---|---|
+| Minimum  | $150  | Rookies and players with less than two years of experience. |
+| Maximum  | $400  | Players with at least two years of experience and an all-star appearance in the most recent season. |
+| Supermax  | $600  | Players with at least two years of experience and a major award win in the most recent season. |
+
+### Contract Clauses
+| Type | Requirements |
 |---|---|
-| Minimum  | $150  |
-| Maximum  | $400  |
-| Supermax  | $600  |
+| No Trade Clause | Must be on a supermax contract |
+| No Cut Clause | Must be on supermax/maximum contract |
 
 ### Team Example
 | Player   | Amount |
