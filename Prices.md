@@ -15,3 +15,7 @@
 | Silver | 150 Skill Points	| More expensive for noticeable improvements. |
 | Gold | 300 Skill Points	| Significant investment for powerful effects. |
 | Hall of Fame | 750 Skill Points	| Very expensive for elite-level badge benefits. |
+
+# Fake Career Path
+This is a five-season career path for a fake player to show you how your career could go as a max earner.
+
