@@ -7,7 +7,7 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 ### Post Creation
 
   #### Base Players
-  - Players will start out with different attributes depending on their **position and archetype**.
+  - Players will start out with all of their attributes at (55) fifty-five.
   - Players will not start out with any badges.
 
   #### Base Currency
@@ -15,7 +15,9 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
   - Players will start out with 50SP.
   - Players will start out with 100XP.
 
-## Seasons
+**What differences do positions and archetypes make to players?**
+> They change your attribute and badge limits, which can be seen [here](#).
+
 Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
 
 ## Resources
