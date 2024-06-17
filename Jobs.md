@@ -3,6 +3,9 @@
 - A player can earn a maximum of 90SP per game week (per set of games).
 - A player can have as many jobs as they'd like as long as they are active in those jobs.
 
+**Why can I only earn 1,620SP each season?**
+> It's equivalent to half of the money you'd earn on a supermax contract.
+
 # Media Jobs
 These are jobs that will pay you SP to complete (to purchase attributes, and badges).
 
