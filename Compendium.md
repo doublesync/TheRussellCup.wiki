@@ -17,3 +17,11 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 
 ## Seasons
 Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
+
+## Scheduling
+To schedule our seasons, we use this [website](https://www.footballguys.com/schedulemaker).
+- Head over to the website.
+- Click the eighteen games option.
+- Click the eight teams option.
+- Click 'we don't use conferences'.
+- You should see the generated schedule.
