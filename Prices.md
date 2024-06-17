@@ -1,5 +1,3 @@
-Here are the prices of attributes, badges, tendencies, animations, and gear.
-
 # Attribute Prices
 | Range | Cost per Point | Notes |
 |---|---|---|
