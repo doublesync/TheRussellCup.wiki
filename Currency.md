@@ -22,5 +22,5 @@ Our salary cap rules are pretty straight-forward.
 | Type  |  Amount | Percent |
 |---|---|---|
 | Minimum  | $200  | 5% |
-| Maximum  | $400  | 33% }
+| Maximum  | $400  | 33% |
 | Supermax  | $600  | 50% |
