@@ -30,7 +30,7 @@ Our salary cap rules are pretty straight-forward.
 | Maximum  | $400  | Players with at least two years of experience and an all-star appearance in the most recent season. |
 | Supermax  | $600  | Players with at least two years of experience and a major award win in the most recent season. |
 
-A team cannot go over the salary cap for any reason, however, there may be variables that change a player's effect (hit) on the salary cap.
+A team cannot go over the salary cap for any reason but there may be variables that change a player's effect (hit) on the salary cap.
 
 ### Contract Clauses
 | Type | Requirements |
