@@ -21,8 +21,8 @@
 > As you can see, you don't want to get too greedy with the attributes. It may be nice to have a bunch of maxed out attributes, but badges are necessary as well. A year's worth of maximum earnings would allow you to buy six hall of fame badges, and one gold badge. Each hall of fame badge cost 15.4% of your potential yearly earnings.
 
 # Other Prices
-- Tendency upgrades cost (1) one Experience Point.
-- Animations cost (100) one-hundred Experience Points.
+- Tendency upgrades cost (1) one Experience Point (per change).
+- Animations cost (100) one-hundred Experience Points (per change).
 - Player gear dynamically releases in our Discord server and is available for purchase at limited times through the season. They will usually cost around (300) three-hundred Experience Points.
 
 # Mock Career
