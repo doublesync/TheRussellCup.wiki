@@ -1,12 +1,12 @@
 # Attribute Prices
 | Range | Cost per Point | Notes |
 |---|---|---|
-| 0-60	| 1	| Relatively cheap to allow for early foundation building. |
-| 61-75	| 3	| Gradually increasing cost to encourage strategic point allocation. |
-| 76-85	| 6	| More expensive for significant improvement, requiring focused investment. |
-| 86-90	| 9	| Very expensive to represent diminishing returns on further upgrades. |
-| 91-95	| 13	| Extremely expensive for achieving near-perfect attributes. |
-| 96-99	| 16	| Prohibitively expensive to prevent maxing out attributes in a single season. |
+| 55-60	| 1 Skill Point	| Relatively cheap to allow for early foundation building. |
+| 61-75	| 3 Skill Points	| Gradually increasing cost to encourage strategic point allocation. |
+| 76-85	| 6 Skill Points	| More expensive for significant improvement, requiring focused investment. |
+| 86-90	| 9 Skill Points	| Very expensive to represent diminishing returns on further upgrades. |
+| 91-95	| 13 Skill Points	| Extremely expensive for achieving near-perfect attributes. |
+| 96-99	| 16 Skill Points	| Prohibitively expensive to prevent maxing out attributes in a single season. |
 
 # Badge Prices
 | Badge Tier | Cost | Notes |
