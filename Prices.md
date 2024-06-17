@@ -16,6 +16,6 @@
 | Gold | 300 Skill Points	| Significant investment for powerful effects. |
 | Hall of Fame | 750 Skill Points	| Very expensive for elite-level badge benefits. |
 
-# Fake Career Path
+# Mock Career
 This is a five-season career path for a fake player to show you how your career could go as a max earner.
 
