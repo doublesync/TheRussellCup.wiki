@@ -19,7 +19,7 @@ Click on a module below to see information respective to it's topic.
 
 | Module | Link |
 | ------ | ----- |
-| Compendium | [Click here](https://github.com/doublesync/RussellCupDocs/blob/main/COMPENDIUM.md) |
+| Compendium | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Compendium) |
 | Style Guide | [Click here](#) |
 | Scheduling | [Click here](#) |
 | Technology | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Technology) |
