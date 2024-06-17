@@ -8,7 +8,7 @@ This jobs requires you to stream league games, it's self-explanatory.
 This jobs requires you to upkeep and enforce the league's style guide.
 
 ## Media Creator
-This jobs requires you to create media about ongoing events in the league.
+This jobs requires you to create media about ongoing events in the league. There are five different media companies you can work for.
 - ESPN (anyone can join, mostly for graphics)
 - ESPN+ (quality ESPN members can apply/join)
 - StatMuse (anyone can join, mostly for statistics)
