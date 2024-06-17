@@ -11,6 +11,8 @@ Here are the prices of attributes, badges, tendencies, animations, and gear.
 | 96-99	| 16-20	| Prohibitively expensive to prevent maxing out attributes in a single season. |
 
 # Badge Prices
+| Badge Tier | Cost | Notes |
+|---|---|---|
 | Bronze	| 50-100 Skill Points	| Relatively low cost for basic skill enhancements. |
 | Silver	| 150-250 Skill Points	| More expensive for noticeable improvements. |
 | Gold	| 300-500 Skill Points	| Significant investment for powerful effects. |
