@@ -8,6 +8,8 @@
 | 91-95	| 13 Skill Points	| Extremely expensive for achieving near-perfect attributes. |
 | 96-99	| 16 Skill Points	| Prohibitively expensive to prevent maxing out attributes in a single season. |
 
+> Upgrading an attribute from (55 - 90) would cost you 201 Skill Points, which is only 4% of your potential yearly earnings if you are on a supermax contract and are very consistent with media throughout the season.
+
 # Badge Prices
 | Badge Tier | Cost | Notes |
 |---|---|---|
