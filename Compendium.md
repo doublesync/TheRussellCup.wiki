@@ -1,4 +1,4 @@
-## General Players
+## Players
 
 ### Creation Process
 Read our [creation process](https://github.com/doublesync/RussellCupDocs/blob/main/articles/creation-process.md) page to see more information.
@@ -14,3 +14,6 @@ Read our [creation process](https://github.com/doublesync/RussellCupDocs/blob/ma
   Read our [currency](https://github.com/doublesync/RussellCupDocs/blob/main/articles/currency.md) page to see more information.
   - Players will start out with 50SP.
   - Players will start out with 100XP.
+
+## Seasons
+Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
