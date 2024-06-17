@@ -6,7 +6,7 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 
 ### Post Creation
 
-  #### Base Players
+  #### Initially
   - Players will start out with all of their attributes at (55) fifty-five.
   - Players will not start out with any badges.
 
