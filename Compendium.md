@@ -1,7 +1,7 @@
 ## Players
 
 ### Creation Process
-Read our [creation process](https://github.com/doublesync/RussellCupDocs/blob/main/articles/creation-process.md) page to see more information.
+Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Creation) page to see more information.
 
 
 ### Post Creation
