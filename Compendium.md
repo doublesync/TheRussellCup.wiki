@@ -31,3 +31,7 @@ To get draft lottery results, we use this [website](https://www.fantasydraftlott
 - Select the weighted option.
 - Enter lottery weights (chances).
 - You should see the generated results.
+
+To style league announcements and documents, we use our very own [style guide](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide).
+- Administrators are expected to learn the style guide and use it.
+- Style guide upkeep will be lucrative.
