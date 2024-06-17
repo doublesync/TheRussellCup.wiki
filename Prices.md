@@ -17,5 +17,5 @@
 | Hall of Fame | 750 Skill Points	| Very expensive for elite-level badge benefits. |
 
 # Mock Career
-This is a five-season career path for a fake player to show you how your career could go as a max earner.
+This is a five-season career path for a mock player to show you how your career could go as a max earner.
 
