@@ -1,4 +1,4 @@
-# Technology
+# Stack 
 
 For you tech-nerds that may be seeing this page, here's the stack we used to make our website.
 
