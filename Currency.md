@@ -2,7 +2,7 @@
 There are two different types of currency a player can attain.
 
 - SP
-    - **Heavily through media, but also through some jobs.**
+    - **Earned heavily through media.**
     - Used to buy attributes.
     - Used to buy badges.
 - XP
