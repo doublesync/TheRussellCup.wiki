@@ -5,8 +5,8 @@ The style guide is to keep announcements, write-ups, and any other literature pr
 - Times New Roman, 12pt
 
 # Standards
-- Always start your announcement with a bold title.
-- If you have sub-topics, start them with a bold subtitle.
+- Always start your text with a bold title.
+- If your text has sub-topics, start them with a bold subtitle.
 
 # Timestamps
 Due to time-zone differences, we use dynamic timestamps to announce event dates using this [website](https://r.3v.fi/discord-timestamps/).
