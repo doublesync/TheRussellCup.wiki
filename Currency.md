@@ -38,3 +38,5 @@ Our salary cap rules are pretty straight-forward.
 | Player 3 | $150 |
 | Player 4 | $150 |
 | Player 5 | $150 |
+
+All of these contracts add up to **$1,200.** So, this would be a valid team. Any team with a salary cap less-or-equal to the salary cap is a valid team.
