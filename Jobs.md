@@ -10,7 +10,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, badges,
 - Style Guider
     - This jobs requires you to upkeep and enforce the league's style guide.
 
-- Media Creator
+- Media Member
 
     - This jobs requires you to create media about ongoing events in the league. There are five different media 
       companies you can work for. Job leaders will decide on weekly topics you should base your media on.
@@ -20,3 +20,6 @@ These are jobs that will pay you SP to complete (to purchase attributes, badges,
         - StatMuse (anyone can join, mostly for statistics)
         - RealGM (anyone can join, mostly for articles)
         - Uninterrupted (quality RealGM members can apply/join)
+
+- Job Leader
+    - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
