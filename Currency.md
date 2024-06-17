@@ -30,11 +30,15 @@ Our salary cap rules are pretty straight-forward.
 | Maximum  | $400  | Players with at least two years of experience and an all-star appearance in the most recent season. |
 | Supermax  | $600  | Players with at least two years of experience and a major award win in the most recent season. |
 
+A team cannot go over the salary cap for any reason, however, there may be variables that change a player's effect (hit) on the salary cap.
+
 ### Contract Clauses
 | Type | Requirements |
 |---|---|
 | No Trade Clause | Must be on a supermax contract. |
 | No Cut Clause | Must be on supermax/maximum contract. |
+
+Contract clauses can be offered with new contracts or extensions.
 
 ### Team Example
 | Player   | Amount |
@@ -44,5 +48,3 @@ Our salary cap rules are pretty straight-forward.
 | Player 3 | $150 |
 | Player 4 | $150 |
 | Player 5 | $150 |
-
-All of these contracts add up to **$1,200.** So, this would be a valid team. Any team with a salary cap less-or-equal-to the salary cap is a valid team.
