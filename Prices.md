@@ -27,7 +27,7 @@ Tendency upgrades cost (1) one Experience Point.
 Animations cost (100) one-hundred Experience Points.
 
 # Gear Prices
-Gears are released dynamically through our Discord server and will be available for purchase at limited times through the season/s. They will usually cost around (300) three-hundred Experience Points.
+Player gear dynamically releases in our Discord server and is available for purchase at limited times through the season. They will usually cost around (300) three-hundred Experience Points.
 
 # Mock Career
 This is a five-season career path for a mock player to show you how your career could go as a max earner.
