@@ -2,7 +2,7 @@
 
 > Welcome to the Wiki, this is where you can find all of our league and project information.
 
-## Introduction
+## Getting Started
 Upon joining our league, you can expect to see the features below on our website, Discord server, and other services we use.
 
 - Creating and managing a player through our website.
@@ -12,7 +12,7 @@ Upon joining our league, you can expect to see the features below on our website
 - Joining live streams through Twitch/YouTube.
 - Earning achievements through our website.
   
-> [Click here](https://discord.gg/hCn3uSfDWX) to join our community.
+> [Click here](https://discord.gg/hCn3uSfDWX) to join our community server.
 
 ## Modules
 Click on a module below to see information respective to it's topic.
