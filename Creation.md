@@ -1,9 +1,9 @@
 The creation process goes as follows.
 
 - **Player selects**
-   - first name, last name, position, weight, country, and college.
+   - First Name, Last Name, Position, Weight, Country, and College.
 - **Randomly generated** 
-   - height, and archetype.
+   - Height, and Archetype.
 
 ## Random Generation
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
