@@ -11,7 +11,7 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
   - Players will not start out with any badges.
 
   #### Base Currency
-  Read our [currency](https://github.com/doublesync/RussellCupDocs/blob/main/articles/currency.md) page to see more information.
+  Read our [currency](https://github.com/doublesync/TheRussellCup/wiki/Currency) page to see more information.
   - Players will start out with 50SP.
   - Players will start out with 100XP.
 
