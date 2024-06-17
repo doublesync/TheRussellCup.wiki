@@ -6,7 +6,7 @@ There are two different types of currency a player can attain.
     - Used to buy attributes.
     - Used to buy badges.
 - XP
-    - **Earned through contract pay, jobs, etc.**
+    - **Earned through contract pay, non-media jobs, etc.**
     - Used to buy gear.
     - Used to buy animations.
     - Used to buy tendencies.
