@@ -18,6 +18,8 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 **What differences do positions and archetypes make to players?**
 > They change your attribute and badge limits, which can be seen [here](#).
 
+## Seasons
+
 Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
 
 ## Resources
