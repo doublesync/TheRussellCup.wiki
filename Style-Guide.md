@@ -7,7 +7,7 @@ The style guide is to keep announcements, write-ups, and any other literature pr
 # Standards
 - Always start your text with a bold title.
 - If your text has sub-topics, start them with a bold subtitle.
-- Split your paragraph into sub-topics so it isn't one long block of text; make it easier on the reader's eyes.
+- Split your paragraph into sub-topics so it isn't one long block of text, this way it will be easier on the reader's eyes.
 
 # Timestamps
 Due to time-zone differences, we use dynamic timestamps to announce event dates using this [website](https://r.3v.fi/discord-timestamps/).
