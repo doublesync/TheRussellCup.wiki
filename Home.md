@@ -21,5 +21,4 @@ Click on a module below to see information respective to it's topic.
 | ------ | ----- |
 | Compendium | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Compendium) |
 | Style Guide | [Click here](#) |
-| Scheduling | [Click here](#) |
 | Technology | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Technology) |
