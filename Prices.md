@@ -18,6 +18,8 @@
 | Gold | 300 Skill Points	| Significant investment for powerful effects. |
 | Hall of Fame | 750 Skill Points	| Very expensive for elite-level badge benefits. |
 
+> As you can see, you don't want to get too greedy with the attributes. It may be nice to have a bunch of maxed out attributes, but badges are necessary as well. A year's worth of maximum earnings would only allow you to buy: (6) six hall of fame, (1) one gold badge.
+
 # Mock Career
 This is a five-season career path for a mock player to show you how your career could go as a max earner.
 
