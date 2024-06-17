@@ -20,8 +20,14 @@ Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) pag
 
 ## Scheduling
 To schedule our seasons, we use this [website](https://www.footballguys.com/schedulemaker).
-- Head over to the website.
 - Click the eighteen games option.
 - Click the eight teams option.
 - Click 'we don't use conferences'.
 - You should see the generated schedule.
+
+To get draft lottery results, we use this [website](https://www.fantasydraftlottery.com/).
+- Enter a league name.
+- Enter team names.
+- Select the weighted option.
+- Enter lottery weights (chances).
+- You should see the generated results.
