@@ -25,6 +25,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 
 - Job Leader
     - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
+    - You will have the ability to mark media posts for payment on our website (to be approved by administrators).
 
 # Non Media Jobs
 These are jobs that will pay you XP to complete (to purchase gear, animations, and tendencies).
