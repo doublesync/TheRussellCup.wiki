@@ -23,6 +23,7 @@ There are two different types of currency a player can attain.
 Our salary cap rules are pretty straight-forward.
 - There is a total salary cap of **$1,200.**
 
+### Contract Table
 | Type  |  Amount | Percent |
 |---|---|---|
 | Minimum  | $200  | 5% |
