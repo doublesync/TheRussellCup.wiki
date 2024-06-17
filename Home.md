@@ -2,3 +2,25 @@
 
 # Project Wiki
 > Welcome to the Wiki, this is where you can find all of our league and project information.
+
+## Introduction
+Upon joining our league, you can expect to see the features below on our website, Discord server, and other services we use.
+
+- Creating and managing a player through our website.
+- Viewing players, teams, and statistics through our website.
+- Joining league events through our website.
+- Sharing created media through discord and other services.
+- Joining live streams through Twitch/YouTube.
+- Earning achievements through our website.
+  
+> [Click here](https://discord.gg/hCn3uSfDWX) to join our community.
+
+## Modules
+Click on a module below to see information respective to it's topic.
+
+| Module | Link |
+| ------ | ----- |
+| Compendium | [Click here](https://github.com/doublesync/RussellCupDocs/blob/main/COMPENDIUM.md) |
+| Style Guide | [Click here](#) |
+| Scheduling | [Click here](#) |
+| Technology | [Click here](#) |
