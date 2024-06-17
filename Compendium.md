@@ -10,7 +10,7 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
   - Players will start out with all of their attributes at (55) fifty-five.
   - Players will not start out with any badges.
 
-  #### Base Currency
+  #### SP & XP
   Read our [currency](https://github.com/doublesync/TheRussellCup/wiki/Currency) page to see more information.
 
 **What differences do positions and archetypes make to players?**
