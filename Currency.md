@@ -38,4 +38,3 @@ Our salary cap rules are pretty straight-forward.
 | Player 3 | $150 |
 | Player 4 | $150 |
 | Player 5 | $150 |
-| Total | $1,200 |
