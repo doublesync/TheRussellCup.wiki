@@ -1,5 +1,5 @@
 # Players
-There are two different types of currency:
+There are two different types of currency a player can attain.
 
 - SP
     - **Heavily through media, but also through some jobs.**
