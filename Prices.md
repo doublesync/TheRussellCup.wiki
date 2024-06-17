@@ -13,7 +13,7 @@ Here are the prices of attributes, badges, tendencies, animations, and gear.
 # Badge Prices
 | Badge Tier | Cost | Notes |
 |---|---|---|
-| 🥉 | 50-100 Skill Points	| Relatively low cost for basic skill enhancements. |
-| 🥈 | 150-250 Skill Points	| More expensive for noticeable improvements. |
-| 🥇 | 300-500 Skill Points	| Significant investment for powerful effects. |
-| 🟪 | 750-1000 Skill Points	| Very expensive for elite-level badge benefits. |
+| Bronze | 50-100 Skill Points	| Relatively low cost for basic skill enhancements. |
+| Silver | 150-250 Skill Points	| More expensive for noticeable improvements. |
+| Gold | 300-500 Skill Points	| Significant investment for powerful effects. |
+| Hall of Fame | 750-1000 Skill Points	| Very expensive for elite-level badge benefits. |
