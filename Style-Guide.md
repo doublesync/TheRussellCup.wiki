@@ -5,3 +5,4 @@ Due to time-zone differences, we use dynamic timestamps to announce event dates 
 - Enter the date of the event.
 - Enter the time of the event.
 - Choose 'long date with day of week and short time' for the type.
+- Click copy to clipboard and paste into your Discord announcement.
