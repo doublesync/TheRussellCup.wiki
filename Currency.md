@@ -1,4 +1,3 @@
-# Types
 There are two different types of currency:
 
 - SP
