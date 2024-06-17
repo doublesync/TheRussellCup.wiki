@@ -17,6 +17,9 @@ There are two different types of currency a player can attain.
 **Why don't I earn skill points through my contract?**
 > Our league prioritizes roleplay; so people who provide meaningful and creative storylines will reap the benefits. In general, we are a slow-burn league, so it will take time for your player to find his place here.
 
+**Are there a list of jobs and their pay limits?**
+Of course, you can see them [here](#).
+
 # Teams
 
 ## Salary Cap
