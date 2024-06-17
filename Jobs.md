@@ -1,6 +1,9 @@
 # Media Jobs
 These are jobs that will pay you SP to complete (to purchase attributes, badges, etc.)
 
+## Administrator
+This jobs requires you to upkeep the league and help keep everything running smoothly.
+
 ## League Streamer
 This jobs requires you to stream league games, it's self-explanatory.
 
