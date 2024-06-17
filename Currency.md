@@ -40,7 +40,7 @@ A team cannot go over the salary cap for any reason but there may be variables t
 
 Contract clauses can be offered with new contracts or extensions.
 
-### Team Example
+### Contract Examples
 | Player   | Amount |
 |----------|--------|
 | Player 1 | $600 (supermax) |
@@ -48,3 +48,10 @@ Contract clauses can be offered with new contracts or extensions.
 | Player 3 | $150 (minimum) |
 | Player 4 | $150 (minimum) |
 | Player 5 | $150 (minimum) |
+
+### Contract Splits Example
+When a player is paid through their contract, is split between SP and XP. Thirty percent of the contract goes to SP, and seventy percent goes to XP.
+
+| Player | Contract | SP | XP |
+|---|---|---|---|
+| Player 1 | $600 | 180SP | 420XP |
