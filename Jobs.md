@@ -1,19 +1,20 @@
 # Media Jobs
 These are jobs that will pay you SP to complete (to purchase attributes, badges, etc.)
 
-## Administrator
-This jobs requires you to upkeep the league and help keep everything running smoothly.
+- Administrator
+    - This jobs requires you to upkeep the league and help keep everything running smoothly.
 
-## League Streamer
-This jobs requires you to stream league games, it's self-explanatory.
+- League Streamer
+    - This jobs requires you to stream league games, it's self-explanatory.
 
-## Style Guider
-This jobs requires you to upkeep and enforce the league's style guide.
+- Style Guider
+    - This jobs requires you to upkeep and enforce the league's style guide.
 
-## Media Creator
-This jobs requires you to create media about ongoing events in the league. There are five different media companies you can work for.
-- ESPN (anyone can join, mostly for graphics)
-- ESPN+ (quality ESPN members can apply/join)
-- StatMuse (anyone can join, mostly for statistics)
-- RealGM (anyone can join, mostly for articles)
-- Uninterrupted (quality RealGM members can apply/join)
+- Media Creator
+    - This jobs requires you to create media about ongoing events in the league. There are five different media 
+      companies you can work for.
+        - ESPN (anyone can join, mostly for graphics)
+        - ESPN+ (quality ESPN members can apply/join)
+        - StatMuse (anyone can join, mostly for statistics)
+        - RealGM (anyone can join, mostly for articles)
+        - Uninterrupted (quality RealGM members can apply/join)
