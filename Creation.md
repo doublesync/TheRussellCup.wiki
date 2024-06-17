@@ -1,6 +1,6 @@
 The creation process goes as follows.
 
-- **Player selects**
+- **Player selected**
    - First Name, Last Name, Position, Weight, Country, and College.
 - **Randomly generated** 
    - Height, and Archetype.
