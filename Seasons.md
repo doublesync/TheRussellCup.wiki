@@ -1,4 +1,4 @@
-Our league runs off pretty simple standards. 
+**Our league runs off pretty simple standards. **
 - An eighteen game season with eight teams (there are no conferences/divisions)
 - An All-Star break after the thirteenth week of games are finished. 
 - A play-in series if the seventh seed is within two games of the sixth seed.
