@@ -23,3 +23,11 @@ Click on a module below to see information respective to it's topic.
 | Style Guide | [Click here](#) |
 | Scheduling | [Click here](#) |
 | Technology | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Technology) |
+
+## League Process
+Our league runs off pretty simple standards. 
+- An eighteen game season with eight teams (there are no conferences/divisions)
+- An All-Star break after the thirteenth week of games are finished. 
+- A play-in series if the seventh seed is within two games of the sixth seed.
+- A playoff bracket with six qualifying teams (based on regular season and play-in results).
+- Playoff series' are each five games long.
