@@ -1,5 +1,3 @@
-# Compendium
-
 ## General Players
 
 ### Creation Process
