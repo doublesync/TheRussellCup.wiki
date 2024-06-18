@@ -5,7 +5,7 @@ import random
 
 
 # A function used to return an accurate range by including the end of the range
-def real_range(start: int, end: int) -> range:
+def real_range(start, end):
     return range(start, (end + 1))
 
 
