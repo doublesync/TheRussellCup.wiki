@@ -14,4 +14,6 @@ The creation process goes as follows.
 - They do not change your starting attributes or badges.
 
 ## OAK (One of a Kind)
-- Each player has a chance to become OAK, which means they'll have a considerable growth spurt upon creation. There will be different bonuses in the future.
+Each player has a chance to become OAK.
+- You'll have a considerable growth spurt (three inches).
+- You'll start with 20% more starting currency.
