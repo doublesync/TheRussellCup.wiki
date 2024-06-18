@@ -16,6 +16,7 @@ The creation process goes as follows.
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
 
 ## Limits
+- Physical attributes cannot be upgraded or changed.
 - There are no attribute limits whatsoever.
 - Badge limits are solely based on position, you can see them [here](#).
 
