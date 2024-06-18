@@ -11,7 +11,7 @@ The creation process goes as follows.
 - Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
 - A jumpshot will be randomly assigned based on height.
 
-> Jumpshots can be changed with XP.
+> Jumpshots can be purchased with XP.
 
 ## Physicals
 
