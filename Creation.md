@@ -17,7 +17,7 @@ The creation process goes as follows.
 
 ## Limits
 - There are no attribute limits.
-- Badge limits are based on position, you can see them [here](#).
+- Badge limits are solely based on position, you can see them [here](#).
 
 ## Anomalies
 Each player has a chance to become an anomaly.
