@@ -21,7 +21,7 @@ Weight causes your **acceleration and strength** to fluctuate.
 > Each position has acceleration and strength ranges.
 
 **Why can't I choose my height and weight?**
-> Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
+> We want things to be out of your control in some areas to promote the feeling of realism.
 
 ## Limits
 - There are no attribute limits whatsoever.
