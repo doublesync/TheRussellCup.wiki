@@ -13,6 +13,9 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
   #### SP & XP
   Read our [currency](https://github.com/doublesync/TheRussellCup/wiki/Currency) page to see more information.
 
+  #### Upgrading
+  Read our [upgrading](#) page to see more information.
+
 **What differences do positions and archetypes make to players?**
 > They change your attribute and badge limits, which can be seen [here](#). They also change how much SP and XP you start with.
 
