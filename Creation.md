@@ -19,7 +19,7 @@ Height causes your **speed, speed with ball, and vertical** to fluctuate.
 Weight causes your **acceleration and strength** to fluctuate.
 > Our body types are lightest, light, default, heavy, and heaviest.
 
-**Why can't I choose my weight?**
+**Why can't I choose my height and weight?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
 
 ## Limits
