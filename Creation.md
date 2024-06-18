@@ -12,6 +12,9 @@ The creation process goes as follows.
 ## Body Types
 - They set your physical attributes, which cannot be upgraded or changed.
 
+**Why can't I choose my body type?**
+> Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
+
 ## OAK (One of a Kind)
 Each player has a chance to become OAK.
 - You'll have a considerable growth spurt of three inches.
