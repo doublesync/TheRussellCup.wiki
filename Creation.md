@@ -13,7 +13,7 @@ The creation process goes as follows.
 
 ### Height
 Height causes your **speed, speed with ball, and vertical** to fluctuate.
-> Heights range from 6'0 to 7'1
+> Heights range from 6'0 to 7'1.
 
 ### Weight
 Weight causes your **acceleration and strength** to fluctuate.
