@@ -1,4 +1,4 @@
-**playerWeight.py**
+**pWeight.py**
 ```python
 # Python imports
 import random
