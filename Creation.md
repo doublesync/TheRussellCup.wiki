@@ -15,7 +15,7 @@ The creation process goes as follows.
 **Why can't I choose my body type?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
 
-## OAK (One of a Kind)
-Each player has a chance to become OAK.
+## Anomalies
+Each player has a chance to become an anomaly.
 - You'll have a considerable growth spurt of three inches.
 - You'll start with (20%) twenty-percent more currency.
