@@ -5,7 +5,7 @@
 - The current game week is hard-coded and is changed after each week passes.
 - Earning limits are validated when there is an attempted payment, so you won't be able to receive a payment if you have already earned too much money.
 
-> hard-coded - programmed into the website.
+> hard-coded means programmed into the website.
 
 **Why can I only earn 1,620SP each season?**
 > It's equivalent to half of the money you'd earn on a supermax contract.
