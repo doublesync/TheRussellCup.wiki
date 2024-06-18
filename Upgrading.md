@@ -43,4 +43,4 @@ You'll choose an attribute or badge category.
 - Two badges will be randomly generated.
 - The generated badges will be increased by (1-2).
 
-> Don't worry! Maxed out badges cannot be selected.
+> Don't worry! Maxed out badges won't be generated.
