@@ -13,15 +13,11 @@ The creation process goes as follows.
 
 ### Height
 Height causes your **speed, speed with ball, and vertical** to fluctuate.
-- 6'0 to 7'1
+> Heights range from 6'0 to 7'1
 
 ### Weight
 Weight causes your **acceleration and strength** to fluctuate.
-- Lightest
-- Light
-- Default
-- Heavy
-- Heaviest
+> Our body types are lightest, light, default, heavy, and heaviest.
 
 **Why can't I choose my body type?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
