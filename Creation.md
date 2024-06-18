@@ -9,8 +9,9 @@ The creation process goes as follows.
 - Heights are randomly generated based on the selected position.
 - Weight is randomly generated based on the selected position as well.
 - Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
+- A jumpshot will be randomly assigned based on height.
 
-> Each position has it's own height and weight range.
+> Jumpshots can be changed with XP.
 
 ## Physicals
 
@@ -28,7 +29,7 @@ Weight causes your **acceleration and strength** to fluctuate.
 ## Limits
 - There are no attribute limits whatsoever.
 - Physical attributes cannot be upgraded or changed.
-- Badge limits are solely based on position, you can see them [here](#).
+- Badge restrictions are solely based on position, you can see them [here](#).
 
 ## Anomalies
 Each player has a chance to become an anomaly.
