@@ -13,8 +13,6 @@ There are several different upgrade packages which have specific categories they
 - Post Play
 
 ## Types
-- Starter
-- Premium
 
 ### Starter Package
 You'll choose an attribute or badge category.
