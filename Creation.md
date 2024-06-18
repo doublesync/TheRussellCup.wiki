@@ -1,9 +1,9 @@
 The creation process goes as follows.
 
 - **Player selected**
-   - First Name, Last Name, Position, Weight, Country, and College.
+   - First Name, Last Name, Position, Country, and College.
 - **Randomly generated** 
-   - Height, and Body Type.
+   - Height, and Weight.
 
 ## Random
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
@@ -19,7 +19,7 @@ Height causes your **speed, speed with ball, and vertical** to fluctuate.
 Weight causes your **acceleration and strength** to fluctuate.
 > Our body types are lightest, light, default, heavy, and heaviest.
 
-**Why can't I choose my body type?**
+**Why can't I choose my weight?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
 
 ## Limits
