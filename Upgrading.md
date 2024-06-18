@@ -1,7 +1,7 @@
 Upgrading is simple but different than other simulation leagues.
 
 # Manually
-While packages exist (information below), you can still manually upgrade certain attributes. Doing so is self-explanatory on the website, but you can see prices [here](#).
+You can obviously upgrade attributes and badges manually by choosing which items to increase and paying for them with Skill Points. You can see the prices [here](#).
 
 # Packages
 There are several different upgrade packages which have specific categories they cater to. Unlike manual upgrades, packages can be purchased with XP.
