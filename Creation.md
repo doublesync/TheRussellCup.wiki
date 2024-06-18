@@ -9,9 +9,9 @@
 - Heights are randomly generated based on the selected position.
 - Weight is randomly generated based on the selected position as well.
 - Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
-- A jumpshot will be randomly assigned based on height.
+- A jump shot will be randomly assigned based on height.
 
-> Jumpshots can be purchased with XP.
+> Jump shots can be purchased with XP.
 
 ## Physicals
 
