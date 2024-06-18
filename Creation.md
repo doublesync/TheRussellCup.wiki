@@ -23,9 +23,6 @@ Height causes your **speed, speed with ball, and vertical** to fluctuate.
 Weight causes your **acceleration and strength** to fluctuate.
 > Each position has acceleration and strength ranges.
 
-**Why can't I choose my height and weight?**
-> We want things to be out of your control in some areas to promote the feeling of realism.
-
 ## Limits
 - There are no attribute limits whatsoever.
 - Physical attributes cannot be upgraded or changed.
