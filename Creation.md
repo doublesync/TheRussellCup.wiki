@@ -6,7 +6,7 @@ The creation process goes as follows.
 - Players start out with all of their badges at (0) zero.
 
 ## Random
-- Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
+- Heights are randomly generated based on the selected position.
 - Weight is randomly generated based on the selected position as well.
 - Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
 
