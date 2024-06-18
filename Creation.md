@@ -3,10 +3,10 @@ The creation process goes as follows.
 - **Player selected**
    - First Name, Last Name, Position, Country, and College.
 - **Randomly generated** 
-   - Height, and Weight.
+   - Height, Weight, and Wingspan.
 
 ## Random
-- Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
+- Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely. Wingspans work exactly the same, they just have different ranges.
 - Archetypes are randomly generated based on the selected position as well, but have no probability differences. Each archetype has the same chance of being chosen.
 
 ## Physicals
