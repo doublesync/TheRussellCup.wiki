@@ -3,15 +3,14 @@ The creation process goes as follows.
 - **Player selected**
    - First Name, Last Name, Position, Weight, Country, and College.
 - **Randomly generated** 
-   - Height, and Archetype.
+   - Height, and Body Type.
 
 ## Random
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
 - Archetypes are randomly generated based on the selected position as well, but have no probability differences. Each archetype has the same chance of being chosen.
 
-## Archetypes
-- They set your attribute limits, badge limits, and starting currencies. 
-- They do not change your starting attributes or badges.
+## Body Types
+- They set your physical attributes, which cannot be upgraded or changed.
 
 ## OAK (One of a Kind)
 Each player has a chance to become OAK.
