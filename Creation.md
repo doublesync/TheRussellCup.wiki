@@ -16,11 +16,11 @@
 ## Physicals
 
 ### Height
-Height causes your **speed, speed with ball, and vertical** to fluctuate.
+Height causes your **speed, speed with ball, acceleration, and vertical** to fluctuate.
 > Heights range from (6'0) six-foot to (7'1) seven-one.
 
 ### Weight
-Weight causes your **acceleration and strength** to fluctuate.
+Weight causes your **strength** to fluctuate.
 > Each position has acceleration and strength ranges.
 
 ## Limits
