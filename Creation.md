@@ -15,6 +15,10 @@ The creation process goes as follows.
 **Why can't I choose my body type?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
 
+## Limits
+- There are no attribute limits.
+- Badge limits are based on position, you can see them [here](#).
+
 ## Anomalies
 Each player has a chance to become an anomaly.
 - You'll have a considerable growth spurt of three inches.
