@@ -1,7 +1,7 @@
 The creation process goes as follows.
 
 - **Player will choose** first name, last name, position, country, college.
-- **Player will have randomized** height, weight, and position.
+- **Player will be assigned** height, weight, and position.
 - Players start out with all of their attributes at (55) fifty-five. 
 - Players start out with all of their badges at (0) zero.
 
