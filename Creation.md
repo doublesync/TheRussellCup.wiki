@@ -1,9 +1,9 @@
 The creation process goes as follows.
 
-- **Player selected**
-   - First Name, Last Name, Position, Country, and College.
-- **Randomly generated** 
-   - Height, Weight, and Wingspan.
+- **Player will choose** first name, last name, position, country, college.
+- **Player will have randomized** height, weight, and position.
+- Players start out with all of their attributes at (55) fifty-five. 
+- Players start out with all of their badges at (0) zero.
 
 ## Random
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
