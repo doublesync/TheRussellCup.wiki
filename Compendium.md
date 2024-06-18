@@ -3,7 +3,6 @@
 ### Creation Process
 Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Creation) page to see more information.
 
-
 ### Post Creation
 
   #### Initially
@@ -15,9 +14,6 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 
   #### Upgrading
   Read our [upgrading](https://github.com/doublesync/TheRussellCup/wiki/Upgrading) page to see more information.
-
-**What differences do positions and body types make to players?**
-> They set your physical attributes, which cannot be upgraded or changed.
 
 ## Seasons
 
