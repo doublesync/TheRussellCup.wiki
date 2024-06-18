@@ -22,7 +22,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 - Roster Manager
     - This job requires you to manage the current roster for game streams. This job may overpay if employees are scarce.
 
-- Statistic Logger
+- Stat Manager
     - This job requires you to input statistics from game box scores. This job may overpay if employees are scarce.
 
 - Style Guider
