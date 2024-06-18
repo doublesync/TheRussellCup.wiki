@@ -39,3 +39,6 @@ There are several different upgrade packages which have specific categories they
 - The generated badges will be increased by (1-2).
 
 > Don't worry! Maxed out badges won't be generated.
+
+**Why are packages so expensive?**
+> Packages are to be bought in conjunction with manual upgrades. A supermax player who is active in media jobs should be able to purchase about (5) five premium packages each season.
