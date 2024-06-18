@@ -1,4 +1,4 @@
-The creation process goes as follows.
+**The creation process goes as follows**
 
 - **Player will choose** first name, last name, position, country, college.
 - **Player will be assigned** height, weight, and position.
