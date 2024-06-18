@@ -16,8 +16,8 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
   #### Upgrading
   Read our [upgrading](https://github.com/doublesync/TheRussellCup/wiki/Upgrading) page to see more information.
 
-**What differences do positions and archetypes make to players?**
-> They change your attribute and badge limits, which can be seen [here](#). They also change how much SP and XP you start with.
+**What differences do positions and body types make to players?**
+> They set your physical attributes, which cannot be upgraded or changed.
 
 ## Seasons
 
