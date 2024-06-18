@@ -10,7 +10,7 @@ The creation process goes as follows.
 - Weight is randomly generated based on the selected position as well.
 - Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
 
-> Your position changes which heights and weights can be randomly generated.
+> Each position has it's own height and weight range.
 
 ## Physicals
 
