@@ -12,7 +12,7 @@ There are several different upgrade packages which have specific categories they
 - Interior Defense
 - Post Play
 
-## Package Levels
+## Types
 - Starter
 - Premium
 
