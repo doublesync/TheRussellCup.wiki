@@ -9,8 +9,19 @@ The creation process goes as follows.
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
 - Archetypes are randomly generated based on the selected position as well, but have no probability differences. Each archetype has the same chance of being chosen.
 
-## Body Types
-- They set your physical attributes, which cannot be upgraded or changed.
+## Physicals
+
+### Height
+Height causes your **speed, speed with ball, and vertical** to fluctuate.
+- 6'0 to 7'1
+
+### Weight
+Weight causes your **acceleration and strength** to fluctuate.
+- Lightest
+- Light
+- Default
+- Heavy
+- Heaviest
 
 **Why can't I choose my body type?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
