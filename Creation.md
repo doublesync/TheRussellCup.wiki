@@ -7,8 +7,8 @@ The creation process goes as follows.
 
 ## Random
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
-- Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
 - Archetypes are randomly generated based on the selected position as well, but have no probability differences. Each archetype has the same chance of being chosen.
+- Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
 
 ## Physicals
 
