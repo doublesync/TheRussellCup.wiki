@@ -15,5 +15,5 @@ The creation process goes as follows.
 
 ## OAK (One of a Kind)
 Each player has a chance to become OAK.
-- You'll have a considerable growth spurt (three inches).
-- You'll start with 20% more starting currency.
+- You'll have a considerable growth spurt of three inches.
+- You'll start with (20%) twenty-percent more currency.
