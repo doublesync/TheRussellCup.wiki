@@ -19,6 +19,12 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 - League Streamer
     - This jobs requires you to stream league games, it's self-explanatory.
 
+- Roster Manager
+    - This job requires you to manage the current roster for game streams. This job may overpay if employees are scarce.
+
+- Statistic Logger
+    - This job requires you to input statistics from game box scores. This job may overpay if employees are scarce.
+
 - Style Guider
     - This jobs requires you to upkeep and enforce the league's style guide.
 
