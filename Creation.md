@@ -14,11 +14,11 @@ The creation process goes as follows.
 
 ### Height
 Height causes your **speed, speed with ball, and vertical** to fluctuate.
-> Heights range from 6'0 to 7'1.
+> Heights range from (6'0) six-foot to (7'1) seven-one.
 
 ### Weight
 Weight causes your **acceleration and strength** to fluctuate.
-> Our body types are lightest, light, default, heavy, and heaviest.
+> Each position has acceleration and strength ranges.
 
 **Why can't I choose my height and weight?**
 > Again, this is a realism-centric league. We want things to be out of your control in some areas to promote that feeling.
