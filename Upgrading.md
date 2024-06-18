@@ -14,9 +14,6 @@ There are several different upgrade packages which have specific categories they
 
 ## Types
 
-### Starter Package
-You'll choose an attribute or badge category.
-
 #### Attributes
 
 ##### Starter
