@@ -5,7 +5,7 @@ The creation process goes as follows.
 - **Randomly generated** 
    - Height, and Archetype.
 
-## Random Generation
+## Generated
 - Heights are randomly generated based on the selected position. Taller heights are least likely, and mid-level heights are most likely.
 - Archetypes are randomly generated based on the selected position as well, but have no probability differences. Each archetype has the same chance of being chosen.
 
