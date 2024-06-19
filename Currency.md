@@ -29,17 +29,17 @@ Our salary cap rules are pretty straight-forward.
 ### Contract Table
 | Type  |  Amount | Requirements |
 |---|---|---|
-| Minimum  | $150  | less than two years of experience |
-| Maximum  | $400  | two years of experience, ASG in current or last season. |
-| Supermax  | $600  | two years of experience, ASG in current or last season, and MVP/DPOY in current or last season. |
+| Minimum  | $150  | Less than two years of experience |
+| Maximum  | $400  | Two years of experience, ASG in current or last season. |
+| Supermax  | $600  | Two years of experience, ASG in current or last season, and MVP/DPOY in current or last season. |
 
 A team cannot go over the salary cap for any reason but there may be variables that change a player's effect (hit) on the salary cap.
 
 ### Contract Clauses
 | Type | Requirements |
 |---|---|
-| No Trade Clause | Supermax contract. |
-| No Cut Clause | No requirements. |
+| No Trade Clause | Must be on a supermax contract. |
+| No Cut Clause | There are no requirements. |
 
 Contract clauses can be offered with new contracts or extensions.
 
