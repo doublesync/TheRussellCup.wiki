@@ -16,6 +16,6 @@ Our user-friendly website empowers you to manage every aspect of your player and
 
 ## Modules
 Click on a module below to see information respective to it's topic.
-- [Compendium](https://github.com/doublesync/TheRussellCup/wiki/Compendium)
+- [Getting Started](https://github.com/doublesync/TheRussellCup/wiki/Compendium)
 - [Style Guide](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide)
 - [Technology](https://github.com/doublesync/TheRussellCup/wiki/Technology)
