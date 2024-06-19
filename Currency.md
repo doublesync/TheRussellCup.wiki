@@ -1,4 +1,4 @@
-![Floyd Mayweather counting money.](https://gifdb.com/images/high/nba-flipped-trick-dunk-7k1sgkazvz9wfiw4.gif)
+![Floyd Mayweather counting money.](https://24.media.tumblr.com/tumblr_mbppp27aQY1rr1v76o1_500.gif)
 
 As you navigate your basketball journey, you'll encounter two primary currencies: SP and XP. Each fuels a different aspect of your player's growth.
 
