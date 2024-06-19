@@ -1,3 +1,5 @@
+![Tim Duncan after winning the championship.](https://media.tenor.com/iLYPmFMHM_0AAAAj/dunk-de-rozan.gif)
+
 # Compendium
 
 Welcome, aspiring players!  This section equips you with the knowledge to craft your future superstar.
