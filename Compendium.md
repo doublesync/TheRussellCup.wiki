@@ -1,4 +1,4 @@
-![Tim Duncan after winning the championship.](https://media.tenor.com/iLYPmFMHM_0AAAAj/dunk-de-rozan.gif)
+![Tim Duncan after winning the championship.](https://hoodzpahdesign.com/wp-content/uploads/2020/12/Rodman_Haircuts_V4_dribbble.gif)
 
 # Compendium
 
