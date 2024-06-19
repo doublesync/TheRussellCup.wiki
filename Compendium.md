@@ -1,8 +1,5 @@
 ![Tim Duncan after winning the championship.](https://i.pinimg.com/originals/0d/b1/a3/0db1a3aaa065b2116f26305079ea893b.gif)
 
-
-# Compendium
-
 Welcome, aspiring players!  This section equips you with the knowledge to craft your future superstar.
 
 **Getting Started**
