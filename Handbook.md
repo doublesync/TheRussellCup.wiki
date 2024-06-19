@@ -1,6 +1,3 @@
-This is our handbook page for team managers.
-
-# Salary Cap
 If you haven't already, take a look at our [salary cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
 
 ## SOS Signal
