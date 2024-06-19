@@ -1,3 +1,5 @@
+![](https://si-fl-wp.s3.amazonaws.com/wp-content/uploads/20211106101527/GettyImages-1351200944-1.jpg)
+
 For you tech-nerds that may be seeing this page, here's the stack we used to make our website.
 
 - **Django** - Used for backend.
