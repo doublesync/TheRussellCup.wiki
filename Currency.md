@@ -1,7 +1,5 @@
 ![Floyd Mayweather counting money.](https://i.pinimg.com/originals/42/5e/19/425e193a9d8f36cb5237ce7b4b8b0f02.gif)
 
-# Currency
-
 As you navigate your basketball journey, you'll encounter two primary currencies: SP and XP. Each fuels a different aspect of your player's growth.
 
 **Investing in Your Legacy**
