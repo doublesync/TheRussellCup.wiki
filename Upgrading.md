@@ -1,3 +1,5 @@
+![](https://www.statsperform.com/wp-content/uploads/2020/04/BannerTwitter_NBAConfArtboard-1.jpg)
+
 Upgrading is simple but different than other simulation leagues.
 
 # Manually
