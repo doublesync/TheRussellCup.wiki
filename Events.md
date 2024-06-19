@@ -1,4 +1,5 @@
-![Event vector animation.](https://64.media.tumblr.com/fe5a7825977e8ddc45f4d1204924cb7e/tumblr_poozqnq4uU1xzxg54o7_1280.png)
+![Event vector animation.](https://advancelocal-adapter-image-uploads.s3.amazonaws.com/image.cleveland.com/home/cleve-media/width2048/img/business_impact/photo/new-banner-add-patch-close-upjpg-2fdf5d1bfd156a72.jpg)
+
 
 # Accessory of the Week: Spice Up Your Game!
 Get ready to personalize your players and stand out from the competition with our exciting new feature: Accessory of the Week! Every game week throughout the season, a unique accessory will be randomly selected and made available for purchase by all league members.
