@@ -1,7 +1,5 @@
 ![Event vector animation.](https://img.freepik.com/free-vector/flat-design-business-party-illustration_23-2149481435.jpg)
 
-Our league has several events that will happen throughout the season.
-
 # Accessory of the Week: Spice Up Your Game!
 Get ready to personalize your players and stand out from the competition with our exciting new feature: Accessory of the Week! Every game week throughout the season, a unique accessory will be randomly selected and made available for purchase by all league members.
 
