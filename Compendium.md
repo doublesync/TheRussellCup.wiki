@@ -1,40 +1,29 @@
-## Players
+# Compendium
 
-### Creation Process
-Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Creation) page to see more information.
+Welcome, aspiring players!  This section equips you with the knowledge to craft your future superstar.
 
-### Post Creation
+**Getting Started**
 
-  #### Initially
-  - Players will start out with all of their attributes at (55) fifty-five.
-  - Players will not start out with any badges.
+* **[Creation Process](https://github.com/doublesync/TheRussellCup/wiki/Creation):** Become the architect of your player's story.
 
-  #### SP & XP
-  Read our [currency](https://github.com/doublesync/TheRussellCup/wiki/Currency) page to see more information.
 
-  #### Upgrading
-  Read our [upgrading](https://github.com/doublesync/TheRussellCup/wiki/Upgrading) page to see more information.
 
-## Seasons
 
-Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
-- Read our [rulebook](https://github.com/doublesync/TheRussellCup/wiki/Rulebook) page.
-- Read our [handbook](https://github.com/doublesync/TheRussellCup/wiki/Handbook) page.
+**Resource Pages**
 
-## Resources
-To schedule our seasons, we use this [website](https://www.footballguys.com/schedulemaker).
-- Click the eighteen games option.
-- Click the eight teams option.
-- Click 'we don't use conferences'.
-- You should see the generated schedule.
+For a deeper dive into specific aspects, explore our comprehensive resources.
 
-To get draft lottery results, we use this [website](https://www.fantasydraftlottery.com/).
-- Enter a league name.
-- Enter team names.
-- Select the weighted option.
-- Enter lottery weights (chances).
-- You should see the generated results.
+* **[Currency](https://github.com/doublesync/TheRussellCup/wiki/Currency):** See how our currency system works.
+* **[Upgrading](https://github.com/doublesync/TheRussellCup/wiki/Upgrading):** Learn more about the upgrading process.
+* **[Rulebook](#):** View our official league rulebook.
+* **[Handbook](#):** Learn more about maintaining your position as a manager.
+* **[Seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons):** View our official season process.
 
-To style league announcements and documents, we use our very own [style guide](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide).
-- Administrators are expected to learn the style guide and use it.
-- Style guide upkeep will be a lucrative job for players.
+**Website Resources**
+
+We use these handy tools for scheduling and draft lotteries.
+
+* **[Fantasy Football Guys](https://www.footballguys.com/schedulemaker):** We use this website to generate season schedules.
+* **[Draft Lottery Simulator](https://www.fantasydraftlottery.com/):** We use this website to generate draft lottery results. 
+
+Get ready to craft a legend and lead your team to championship glory!
