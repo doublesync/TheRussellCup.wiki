@@ -30,8 +30,8 @@ There are several different upgrade packages which have specific categories they
 
 ##### Starter
 - Costs 1500XP.
-- Two badge will be randomly generated.
-- The generated badge will be increased by (1).
+- Two badges will be randomly generated.
+- The generated badges will be increased by (1).
 
 ##### Premium
 - Costs 2000XP.
