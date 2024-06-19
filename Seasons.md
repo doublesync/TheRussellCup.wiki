@@ -1,3 +1,5 @@
+![](https://si-fl-wp.s3.amazonaws.com/wp-content/uploads/20161122103136/Russell-Westbrook-FL-Banner.jpg)
+
 **Our league runs off pretty simple standards.**
 - An eighteen game season with eight teams (there are no conferences/divisions)
 - An All-Star break after the thirteenth week.
