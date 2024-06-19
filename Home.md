@@ -14,9 +14,6 @@ Go beyond the individual and assume the mantle of a team manager. Draft your dre
 #### Effortless Customization
 Our user-friendly website empowers you to manage every aspect of your player and team with ease. Configure player upgrades, personalize details, and equip them with the latest gear – all from a convenient online platform. This basketball simulation experience is more than just a game; it's a journey of discovery, strategy, and ultimate triumph. Will you nurture a legendary player or orchestrate a championship dynasty? The choice is yours. Join us today and write your own basketball story!
 
-#### Join the Community
-> [Click here](https://discord.gg/hCn3uSfDWX) to join our community server.
-
 ## Modules
 Click on a module below to see information respective to it's topic.
 - [Compendium](https://github.com/doublesync/TheRussellCup/wiki/Compendium)
