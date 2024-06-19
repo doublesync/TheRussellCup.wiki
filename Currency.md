@@ -29,9 +29,9 @@ Our salary cap rules are pretty straight-forward.
 ### Contract Table
 | Type  |  Amount | Requirements |
 |---|---|---|
-| Minimum  | $150  | Rookies and players with less than two years of experience. |
-| Maximum  | $400  | Players with at least two years of experience and an all-star appearance in the current or last season. |
-| Supermax  | $600  | Players with at least two years of experience, an all-star appearance in the current or last season, and a major award win in the most recent season. |
+| Minimum  | $150  | less than two years of experience |
+| Maximum  | $400  | two years of experience, ASG in current or last season. |
+| Supermax  | $600  | two years of experience, ASG in current or last season, and MVP/DPOY in current or last season. |
 
 A team cannot go over the salary cap for any reason but there may be variables that change a player's effect (hit) on the salary cap.
 
