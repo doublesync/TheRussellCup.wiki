@@ -1,3 +1,5 @@
+![](https://cdn0.sbnation.com/features/2013-NBA-Preview/east/header/header_bulls.jpg)
+
 # Attribute Prices
 | Range | Cost per Point | Notes |
 |---|---|---|
