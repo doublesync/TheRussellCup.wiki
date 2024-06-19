@@ -12,7 +12,7 @@ The script defines a dictionary jumpshot_list that maps height ranges (represent
 - If the player's height falls within a height range in the dictionary, the function randomly selects a jumpshot animation name from the corresponding list and returns it.
 - If the player's height doesn't match any range in the dictionary, the function presumably wouldn't return anything (you might want to add error handling for this case).
 
-**Usage**
+**jumpshot_roll**
 ```python
 height = 72
 jumpshot = jumpshot_roll(height)
