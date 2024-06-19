@@ -1,3 +1,5 @@
+![Event vector animation.](https://img.freepik.com/free-vector/flat-design-business-party-illustration_23-2149481435.jpg)
+
 Our league has several events that will happen throughout the season.
 
 # Accessory of the Week: Spice Up Your Game!
