@@ -1,4 +1,4 @@
-![Event vector animation.](https://advancelocal-adapter-image-uploads.s3.amazonaws.com/image.cleveland.com/home/cleve-media/width2048/img/business_impact/photo/new-banner-add-patch-close-upjpg-2fdf5d1bfd156a72.jpg)
+![Event vector animation.](https://64.media.tumblr.com/50ea5780c4891fef55732b378ef58587/tumblr_poozqnq4uU1xzxg54o4_1280.png)
 
 
 # Accessory of the Week: Spice Up Your Game!
