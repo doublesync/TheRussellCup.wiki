@@ -21,7 +21,6 @@ Height causes your **speed, speed with ball, acceleration, and vertical** to flu
 
 ### Weight
 Weight causes your **strength** to fluctuate.
-> Each position has acceleration and strength ranges.
 
 ## Limits
 - There are no attribute limits whatsoever.
