@@ -1,4 +1,4 @@
-![A basketball player animation.](https://tiqassist.com/wp-content/uploads/2022/09/Team-Header-Background_Basketball-2048x620.webp)
+![A basketball player animation.](https://i.redd.it/cbxl36kjvqj01.jpg)
 
 ## Craft Your Basketball Prodigy
 The journey begins with you. Here's where you take the reins and sculpt the ultimate baller.
