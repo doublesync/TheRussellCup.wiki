@@ -19,7 +19,7 @@ Read our [creation process](https://github.com/doublesync/TheRussellCup/wiki/Cre
 
 Read our [seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons) page to see more information.
 - Read our [rulebook](https://github.com/doublesync/TheRussellCup/wiki/Rulebook) page.
-- Read our [handbook](#) page.
+- Read our [handbook](https://github.com/doublesync/TheRussellCup/wiki/Handbook) page.
 
 ## Resources
 To schedule our seasons, we use this [website](https://www.footballguys.com/schedulemaker).
