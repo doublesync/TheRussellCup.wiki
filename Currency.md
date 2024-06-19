@@ -38,7 +38,7 @@ A team cannot go over the salary cap for any reason but there may be variables t
 ### Contract Clauses
 | Type | Requirements |
 |---|---|
-| No Trade Clause | Must be on a supermax contract. |
+| No Trade Clause | Supermax contract. |
 | No Cut Clause | No requirements. |
 
 Contract clauses can be offered with new contracts or extensions.
