@@ -1,4 +1,4 @@
-![A basketball player animation.](https://64.media.tumblr.com/7edf983f4e309fb5c87cab142ee13a58/tumblr_o2eoszsXrI1riokveo1_400.gif)
+![A basketball player animation.](https://cdn.nba.com/teams/legacy/i.cdn.turner.com/nba/nba/.element/media/2.0/teamsites/warriors/images/20180514_playoffs18_pregame_dance_kd_quinn_.gif)
 
 ## Craft Your Basketball Prodigy
 The journey begins with you. Here's where you take the reins and sculpt the ultimate baller.
