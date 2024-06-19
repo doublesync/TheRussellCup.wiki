@@ -1,60 +1,67 @@
-# Players
-There are two different types of currency a player can attain.
+![Floyd Mayweather counting money.](https://i.pinimg.com/originals/42/5e/19/425e193a9d8f36cb5237ce7b4b8b0f02.gif)
 
-- SP
-    - **Earned heavily through media.**
-    - Used to buy attributes.
-    - Used to buy badges.
-- XP
-    - **Earned through contract pay, non-media jobs, etc.**
-    - Used to buy gear.
-    - Used to buy animations.
-    - Used to buy tendencies.
+# Currency
 
-**So, what is considered media?**
-> Announcement write-ups, graphics, video edits, articles, commentary, game streams, organization/style guide upkeep.
+As you navigate your basketball journey, you'll encounter two primary currencies: SP and XP. Each fuels a different aspect of your player's growth.
 
-**Why don't I earn skill points through my contract?**
-> Our league prioritizes roleplay; so people who provide meaningful and creative storylines will reap the benefits. In general, we are a slow-burn league, so it will take time for your player to find his place here.
+**Investing in Your Legacy**
 
-**Are there a list of jobs and their pay limits?**
-> Of course, you can see them [here](#).
+* **SP:**  This currency is heavily influenced by your media presence. Craft engaging content like write-ups, graphics, videos, or even become a commentator! Sharpen your player's skills by using SP to purchase attribute upgrades and badges.
+* **XP:**  Focus on in-world activities like fulfilling contracts and taking on non-media jobs to rack up XP. Invest XP in gear, animations, and tendencies to personalize your player's on-court style.
 
-# Teams
+**The Power of Storytelling**
 
-## Salary Cap
-Our salary cap rules are pretty straight-forward.
-- There is a total salary cap of **$1,200.**
+Our league prioritizes rich narratives. Engaging media and creative storylines are rewarded with SP, fueling your player's growth. Remember, greatness takes time –  patience and dedication are key! 
 
-### Contract Table
-| Type  |  Amount | Requirements |
-|---|---|---|
-| Minimum  | $150  | Less than two years of experience |
-| Maximum  | $400  | Two years of experience, ASG in current or last season. |
-| Supermax  | $600  | Two years of experience, ASG in current or last season, and MVP/DPOY in current or last season. |
+**Exploring Opportunities**
 
-A team cannot go over the salary cap for any reason but there may be variables that change a player's effect (hit) on the salary cap.
+Curious about job options and their payouts? Check out our comprehensive list [here](https://github.com/doublesync/TheRussellCup/wiki/Jobs/).
 
-### Contract Clauses
-| Type | Requirements |
+## Navigating the League: Teams & Contracts
+
+Welcome to the world of team management! Understanding contracts and salary caps is crucial for building a championship roster.
+
+**The Financial Landscape: Salary Cap**
+
+Our league operates with a clear salary cap of $1,200. This dictates the total amount a team can spend on players.
+
+**Contract Tiers**
+
+* **Minimum ($150):** Reserved for players with less than two years of experience. 
+* **Maximum ($400):** Requires two years of experience and an All-Star Game appearance (current or previous season).
+* **Supermax ($600):** The pinnacle of contracts, awarded to players meeting maximum criteria AND winning MVP/DPOY (current or previous season).
+
+**Staying Within the Cap**
+
+Exceeding the salary cap is strictly prohibited. However, certain factors can influence a player's actual impact on the cap (details to come).
+
+**Contract Clauses**
+
+* **No Trade Clause:** Exclusive to supermax contracts, restricting trades without player consent.
+* **No Cut Clause:**  No limitations; any player can be offered a contract with this clause.
+
+**Contract Options**
+
+These clauses can be negotiated during new contracts or extensions.
+
+**Contract Examples**
+
+Let's see how contracts translate into actual figures.
+
+| Player | Amount |
 |---|---|
-| No Trade Clause | Must be on a supermax contract. |
-| No Cut Clause | There are no requirements. |
+| Player 1 | $600 (Supermax) |
+| Player 2 | $150 (Minimum) |
+| Player 3 | $150 (Minimum) |
+| Player 4 | $150 (Minimum) |
+| Player 5 | $150 (Minimum) |
 
-Contract clauses can be offered with new contracts or extensions.
+**Contract Splits:**
 
-### Contract Examples
-| Player   | Amount |
-|----------|--------|
-| Player 1 | $600 (supermax) |
-| Player 2 | $150 (minimum) |
-| Player 3 | $150 (minimum) |
-| Player 4 | $150 (minimum) |
-| Player 5 | $150 (minimum) |
-
-### Contract Splits Example
-When contract payouts happen, they are split between SP and XP (30/70).
+Upon payout, contracts are divided between SP and XP (30/70 split). 
 
 | Player | Amount | SP | XP |
 |---|---|---|---|
 | Player 1 | $600 | 180SP | 420XP |
+
+Remember, a strong financial strategy is key to building a championship team. Let the games begin!
