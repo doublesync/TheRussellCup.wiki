@@ -1,6 +1,9 @@
 ![Anthony Davis shooting a fadeaway jumpshot](https://deltanewsservice.com/wp-content/uploads/2024/02/edit_photo_005.jpg?w=860&h=360&w=1280&crop=1)
 
 ## The Russell Cup
+[<img style="padding: 5px;" src="https://static.wikia.nocookie.net/shingekinokyojin/images/4/42/Discord_button.png/revision/latest?cb=20170314211136" alt="Join us on discord" height="32" />](https://discord.gg/hCn3uSfDWX)
+
+
 
 #### Become a Player 
 Mold your ideal athlete from the ground up. Choose their position, customize them from head-to-toe, and witness them blossom into a dominant force on the court. Hone their skills through strategic training and watch their stats soar as they climb the ranks. Experience the thrill of seeing your player develop from a raw rookie into a seasoned superstar. Every game, every practice session contributes to their growth, making each victory and milestone even more rewarding.
