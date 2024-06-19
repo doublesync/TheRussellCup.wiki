@@ -1,4 +1,5 @@
-![Tim Duncan after winning the championship.](https://hoodzpahdesign.com/wp-content/uploads/2020/12/Rodman_Haircuts_V4_dribbble.gif)
+![Tim Duncan after winning the championship.](https://images.squarespace-cdn.com/content/v1/590a1d54be6594e6a30a2284/eba67706-3598-4f78-957c-4ce0a6379a49/Lebron+Block.gif)
+
 
 # Compendium
 
@@ -7,9 +8,6 @@ Welcome, aspiring players!  This section equips you with the knowledge to craft 
 **Getting Started**
 
 * **[Creation Process](https://github.com/doublesync/TheRussellCup/wiki/Creation):** Become the architect of your player's story.
-
-
-
 
 **Resource Pages**
 
