@@ -1,33 +1,39 @@
-**The creation process goes as follows**
+![A basketball player animation.](https://64.media.tumblr.com/7edf983f4e309fb5c87cab142ee13a58/tumblr_o2eoszsXrI1riokveo1_400.gif)
 
-- **Player will choose** first name, last name, position, country, college.
-- **Player will be assigned** height, weight, and position.
-- Players start out with all of their attributes at (55) fifty-five. 
-- Players start out with all of their badges at (0) zero.
+## Craft Your Basketball Prodigy
+The journey begins with you. Here's where you take the reins and sculpt the ultimate baller.
 
-## Random
-- Heights are randomly generated based on the selected position.
-- Weight is randomly generated based on the selected position as well.
-- Wingspans are randomly generated on a (40-100) forty-to-one-hundred basis.
-- A jump shot will be randomly assigned based on height.
+* **Become the Architect:** Mold your player's identity – choose their first name, last name, position, and even their national and collegiate background. 
+* **The Body Canvas:** While you define their identity, the game assigns height, weight, and wingspan based on their chosen position. 
+* **A Foundation of Skills:** Every player starts with a neutral base – all attributes sit at a solid 55, and badges are yet to be earned.
 
-> Jump shots can be purchased with XP.
+## Embracing the Random
 
-## Physicals
+Leave some aspects to fate! These player characteristics are randomly generated.
 
-### Height
-Height causes your **speed, speed with ball, acceleration, and vertical** to fluctuate.
-> Heights range from (6'0) six-foot to (7'1) seven-one.
+* **Height in Harmony:** Heights are determined by position, ensuring a realistic range for point guards, centers, and everyone in between.
+* **Weight Within Reason:** Similar to height, weight is influenced by position, creating a believable physical build.
+* **Wingspan: A Reach for Greatness:** Wingspans are randomly assigned within a broad range (40-100), adding a unique element to each player. 
+* **A Signature Shot:** Based on your player's height, a jump shot animation is automatically assigned. Don't worry, you can personalize this later with earned XP!
 
-### Weight
-Weight causes your **strength** to fluctuate.
+## The Physical Powerhouse
 
-## Limits
-- There are no attribute limits whatsoever.
-- Physical attributes cannot be upgraded or changed.
-- Badge restrictions are solely based on position, you can see them [here](#).
+Let's delve into the physical aspects that define your player.
 
-## Anomalies
-Each player has a chance to become an anomaly.
-- You'll have a considerable growth spurt of three inches.
-- You'll start with (25%) twenty-percent more currency.
+* **Height Matters:**  As your player towers over the court, expect their speed, ball handling, acceleration, and leaping ability to be fine-tuned accordingly. 
+* **Weight Packs a Punch:**  A heavier frame translates to increased strength, making them a force to be reckoned with down low.
+
+## Uncapping Potential
+
+There are no hard limits! Here's what sets our player creation apart.
+
+* **Unrestricted Growth:**  There's no ceiling to your player's attribute development. Train hard and watch them soar!
+* **The Body You're Given:** Player heights and weights are permanent, reflecting the unique physicality you drafted.
+* **Badges: Earned, Not Given:**  Badge acquisition is based on position. Check out the restrictions [[here](https://gemini.google.com/app/18243163db5ac47d#)](#) to see what fits your player's path.
+
+## A Touch of the Unexpected
+
+A sprinkle of anomaly can transform your player's trajectory.
+
+* **Unexpected Growth Spurt:**  Lady Luck might bless you with a random three-inch height boost!
+* **Financial Head Start:**  Anomalies come with a perk - a 25% increase in starting currency to fuel your player's development.
