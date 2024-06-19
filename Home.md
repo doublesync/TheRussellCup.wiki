@@ -1,4 +1,4 @@
-![Anthony Davis shooting a fadeaway jumpshot](https://jdsportsusablog.s3.amazonaws.com/wp-content/uploads/2023/05/Copy-of-Britt-HeaderBanner-1367p-x-476p-1.png)
+![Anthony Davis shooting a fadeaway jumpshot](https://deltanewsservice.com/wp-content/uploads/2024/02/edit_photo_005.jpg?w=860&h=360&w=1280&crop=1)
 
 ## The Russell Cup
 
