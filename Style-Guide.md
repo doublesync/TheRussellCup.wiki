@@ -1,3 +1,5 @@
+![](https://uproxx.com/wp-content/uploads/2023/04/sga-top.jpg?w=1024&h=436&crop=1)
+
 The style guide is to keep announcements, write-ups, and any other literature presentable and organized. We'll try our best to follow these standards throughout our documents and posts.
 
 # Fonts
