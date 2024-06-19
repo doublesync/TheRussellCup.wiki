@@ -23,7 +23,7 @@ A team can use an **'SOS Signal'** once every five seasons. The roster will be c
 > No, you don't have to manage your own player like in other leagues.
 
 ## Job Safety
-Team manager jobs are generally safe, unless you have a track record of unsuccessful seasons.
+Team manager jobs are generally safe unless you have a track record of unsuccessful seasons.
 - Managers will be fired & reevaluated after missing the playoffs for four straight years.
 - Managers will be fired & reevaluated after not winning a game in the regular season.
 
