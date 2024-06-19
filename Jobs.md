@@ -1,3 +1,5 @@
+![LeBron banner](https://i.pinimg.com/originals/e2/ae/c3/e2aec3d3bc494862a537d1b8792ab227.png)
+
 # Job Rules
 - A player can earn a maximum of 1,620SP per season.
 - A player can earn a maximum of 90SP per week of games, or game week.
