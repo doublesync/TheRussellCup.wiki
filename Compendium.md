@@ -1,4 +1,4 @@
-![Tim Duncan after winning the championship.](https://cdn3.whatculture.com/images/2014/04/michael-jordan.jpg)
+![Tim Duncan after winning the championship.](https://i.pinimg.com/originals/0d/b1/a3/0db1a3aaa065b2116f26305079ea893b.gif)
 
 
 # Compendium
