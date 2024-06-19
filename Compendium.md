@@ -1,4 +1,4 @@
-![Tim Duncan after winning the championship.](https://i.pinimg.com/originals/0d/b1/a3/0db1a3aaa065b2116f26305079ea893b.gif)
+![Tim Duncan after winning the championship.](https://cdn.nba.com/teams/legacy/www.nba.com/clippers/sites/clippers/files/2400-pat-bev-feature-header-no-text-181021-2.jpg)
 
 Welcome, aspiring players!  This section equips you with the knowledge to craft your future superstar.
 
