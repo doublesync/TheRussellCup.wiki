@@ -1,24 +1,21 @@
-![Anthony Davis shooting a fadeaway jumpshot](https://imageio.forbes.com/specials-images/imageserve/644607bc63ac3d2e0ffa527d/Grizzlies-Lakers-Basketball/960x0.jpg?format=jpg&width=500)
+![Anthony Davis shooting a fadeaway jumpshot](https://64.media.tumblr.com/46eeda798becdb1adb3760c9a150fa94/tumblr_oxbzk16Jsb1sgc3ybo3_500.gif)
 
-> Welcome to the Wiki, this is where you can find all of our league and project information.
+## The Russell Cup
 
-## Getting Started
-Upon joining our league, you can expect to see the features below on our website, Discord server, and other services we use.
+#### Become a Player 
+Mold your ideal athlete from the ground up. Choose their position, customize them from head-to-toe, and witness them blossom into a dominant force on the court. Hone their skills through strategic training and watch their stats soar as they climb the ranks. Experience the thrill of seeing your player develop from a raw rookie into a seasoned superstar. Every game, every practice session contributes to their growth, making each victory and milestone even more rewarding.
 
-- Creating and managing a player through our website.
-- Viewing players, teams, and statistics through our website.
-- Joining league events through our website.
-- Sharing created media through discord and other services.
-- Joining live streams through Twitch/YouTube.
-- Earning achievements through our website.
-  
+#### Become the Architect of Success
+Go beyond the individual and assume the mantle of a team manager. Draft your dream team, orchestrate strategic trades, and make crucial signing decisions. Your shrewd business acumen will determine your team's trajectory, leading them towards championship glory. Feel the weight of expectation as you strive to bring home the ultimate prize - the championship. Every call you make, every player you acquire, carries the hopes and dreams of your city's passionate fans.
+
+#### Effortless Customization
+Our user-friendly website empowers you to manage every aspect of your player and team with ease. Configure player upgrades, personalize details, and equip them with the latest gear – all from a convenient online platform. This basketball simulation experience is more than just a game; it's a journey of discovery, strategy, and ultimate triumph. Will you nurture a legendary player or orchestrate a championship dynasty? The choice is yours. Join us today and write your own basketball story!
+
+#### Join the Community
 > [Click here](https://discord.gg/hCn3uSfDWX) to join our community server.
 
 ## Modules
 Click on a module below to see information respective to it's topic.
-
-| Module | Link |
-| ------ | ----- |
-| Compendium | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Compendium) |
-| Style Guide | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide) |
-| Technology | [Click here](https://github.com/doublesync/TheRussellCup/wiki/Technology) |
+- [Compendium](https://github.com/doublesync/TheRussellCup/wiki/Compendium)
+- [Style Guide](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide)
+- [Technology](https://github.com/doublesync/TheRussellCup/wiki/Technology)
