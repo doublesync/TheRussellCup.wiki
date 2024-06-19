@@ -1,4 +1,4 @@
-![LeBron banner](https://i.pinimg.com/originals/e2/ae/c3/e2aec3d3bc494862a537d1b8792ab227.png)
+![LeBron banner](https://64.media.tumblr.com/60d9aa87fd416b0f09fb5ec99cb8c8ab/tumblr_poozqnq4uU1xzxg54o6_1280.png)
 
 # Job Rules
 - A player can earn a maximum of 1,620SP per season.
