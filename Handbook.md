@@ -1,3 +1,5 @@
+![An NBA banner](https://nbajerseyfast.files.wordpress.com/2013/05/cropped-banner-nba.jpg)
+
 If you haven't already, take a look at our [salary cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
 
 ## SOS Signal
