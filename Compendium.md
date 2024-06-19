@@ -1,4 +1,4 @@
-![Tim Duncan after winning the championship.](https://images.squarespace-cdn.com/content/v1/590a1d54be6594e6a30a2284/eba67706-3598-4f78-957c-4ce0a6379a49/Lebron+Block.gif)
+![Tim Duncan after winning the championship.](https://cdn3.whatculture.com/images/2014/04/michael-jordan.jpg)
 
 
 # Compendium
