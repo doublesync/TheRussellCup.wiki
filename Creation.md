@@ -30,4 +30,4 @@ Weight causes your **strength** to fluctuate.
 ## Anomalies
 Each player has a chance to become an anomaly.
 - You'll have a considerable growth spurt of three inches.
-- You'll start with (20%) twenty-percent more currency.
+- You'll start with (25%) twenty-percent more currency.
