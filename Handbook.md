@@ -12,7 +12,7 @@ A team can use an **'SOS Signal'** once every five seasons. The roster will be c
 ## Clauses
 **No-Trade Clause**
 - NTC must be vetoed within twenty-four hours of the trade being accepted by both teams. 
-- The roster and website are not to be edited until twenty-four hours after the trade has been announced.
+- The roster and website are not to be edited until twenty-four hours after the trade has been announced, or the player has approved the trade.
 
 **No-Cut Clause**
 - A player with a NCC must request the release themselves with team approval.
