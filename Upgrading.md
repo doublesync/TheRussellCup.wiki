@@ -2,6 +2,9 @@
 
 Upgrading is simple but different than other simulation leagues.
 
+**When are upgrades added to the roster?**
+> Upgrades are added to the roster once every game week.
+
 # Manually
 You can obviously upgrade attributes and badges manually by choosing which items to increase and paying for them with Skill Points. You can see the prices [here](https://github.com/doublesync/TheRussellCup/wiki/Prices).
 
