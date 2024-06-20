@@ -16,6 +16,24 @@ Leave some aspects to fate! These player characteristics are randomly generated.
 * **Wingspan: A Reach for Greatness:** Wingspans are randomly assigned within a broad range (40-100), adding a unique element to each player. 
 * **A Signature Shot:** Based on your player's height, a jump shot animation is automatically assigned. Don't worry, you can personalize this later with earned XP!
 
+### Height Logic
+Imagine you have the numbers **(1-100)** in a hat. To decide on a player's height, we're going to draw one number. Once we have our drawn number, we will check a table that has the odds/range for each possible height. 
+
+For the sake of league integrity, we won't publicly display height probabilities, but you can find them [here](https://github.com/doublesync/TheRussellCup/blob/main/simulation/scripts/height.py).
+
+**Simplified**
+```
+    Number = Random number from (1-100)
+    Point Guard
+        if (Number) lands in (1-4), height = 72,
+        if (Number) lands in (5-30), height =  73,
+        if (Number) lands in (31-70), height = 74,
+        if (Number) lands in (71-95), height = 75,
+        if (Number) lands in (96-100), height = 76,
+```
+
+> The height is displayed in inches.
+
 ## The Physical Powerhouse
 
 Let's delve into the physical aspects that define your player.
@@ -29,7 +47,7 @@ There are no hard limits! Here's what sets our player creation apart.
 
 * **Unrestricted Growth:**  There's no ceiling to your player's attribute development. Train hard and watch them soar!
 * **The Body You're Given:** Player heights and weights are permanent, reflecting the unique physicality you drafted.
-* **Badges: Earned, Not Given:**  Badge acquisition is based on position. Check out the restrictions [[here](https://gemini.google.com/app/18243163db5ac47d#)](#) to see what fits your player's path.
+* **Badges: Earned, Not Given:**  Badge acquisition is based on position. Check out the restrictions [here](#) to see what fits your player's path.
 
 ## A Touch of the Unexpected
 
