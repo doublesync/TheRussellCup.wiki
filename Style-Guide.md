@@ -3,13 +3,13 @@
 The style guide is to keep announcements, write-ups, and any other literature presentable and organized. We'll try our best to follow these standards throughout our documents and posts.
 
 # Fonts
-- Garamond, 12pt
-- Times New Roman, 12pt
+We don't have a font preference as you will be forced to use Discord or the website's default font.
 
 # Standards
 - Always start your text with a bold title.
 - Split your paragraph into sub-topics so it isn't one long block of text, this way it will be easier on the reader's eyes.
 - Always start your sub-topics with a bold subtitle.
+- Images are always great, try to add some to intrigue visual readers.
 
 # Timestamps
 Due to time-zone differences, we use dynamic timestamps to announce event dates using this [website](https://r.3v.fi/discord-timestamps/).
