@@ -1,5 +1,3 @@
-## Veteran Years
-
 As players enter the twilight of their careers, their performance naturally declines. 
 
 Here's a breakdown of the regression system in our league.
