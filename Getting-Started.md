@@ -16,6 +16,8 @@ For a deeper dive into specific aspects, explore our comprehensive resources.
 * **[Handbook](#):** Learn more about maintaining your position as a manager.
 * **[Seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons):** View our official season process.
 
+If you're looking for more detail, check out our [guide](https://docs.google.com/document/d/1XOTo5SRCeny5tiMV8OUxS8Gsoj14qi_B2R5Q1y72Ct4/edit).
+
 **Website Resources**
 
 We use these handy tools for scheduling and draft lotteries.
