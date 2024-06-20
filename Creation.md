@@ -17,7 +17,7 @@ Leave some aspects to fate! These player characteristics are randomly generated.
 * **A Signature Shot:** Based on your player's height, a jump shot animation is automatically assigned. Don't worry, you can personalize this later with earned XP!
 
 ### Height Logic
-Imagine you have the numbers **(1-100)** in a hat. To decide on a player's height, we're going to draw one number. Once we have our drawn number, we will check a table that has the odds/range for each possible height. 
+Imagine you have the numbers **(1-100)** in a hat. To decide on a player's height, we're going to draw one number. Once we have our number, we will check a table that has the odds/range for each possible height. 
 
 For the sake of league integrity, we won't publicly display height probabilities, but you can find them [here](https://github.com/doublesync/TheRussellCup/blob/main/simulation/scripts/height.py).
 
