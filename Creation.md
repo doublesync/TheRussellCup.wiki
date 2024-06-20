@@ -30,6 +30,11 @@ For the sake of league integrity, we won't publicly display height probabilities
         if (Number) lands in (31-70), height = 74,
         if (Number) lands in (71-95), height = 75,
         if (Number) lands in (96-100), height = 76,
+
+    Example:
+        Number = 76
+        Height = 75 (6'3)
+
 ```
 
 > The height is displayed in inches.
