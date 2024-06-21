@@ -40,7 +40,7 @@ A team can restructure one contract each off-season.
 - A restructure requires player and administrator approval; don’t expect to abuse restructures as they must have a good reason behind them.
 
 ## Blow It Up!
-A team can use an **'SOS Signal'** once every five seasons. The roster will be cleared and players will be put on the free agent market. Think of this action as filing bankruptcy. There are, however, some qualifications that must be met.
+A team can use an **Blow It Up!** once every five seasons. The roster will be cleared and players will be put on the free agent market. Think of this action as filing bankruptcy. There are, however, some qualifications that must be met.
 - The team must have a losing record.
 - The team must have missed the playoffs two years straight.
 - The team must not have a super-maximum player signed.
