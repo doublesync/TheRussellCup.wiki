@@ -1,28 +1,54 @@
 ![An NBA banner](https://nbajerseyfast.files.wordpress.com/2013/05/cropped-banner-nba.jpg)
 
-If you haven't already, take a look at our [salary cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
+Managing a successful team is hard work. Follow our handbook to progress your skills and lead your team to the championship.
+- Most of this information is also in our [Official Guide](https://docs.google.com/document/d/1XOTo5SRCeny5tiMV8OUxS8Gsoj14qi_B2R5Q1y72Ct4/edit?usp=sharing).
+- Take a look at our [Salary Cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
 
-## SOS Signal
+## Trades
+
+### Trade Approval
+Each trade will require approval from administrators. Approval isn’t based on the lob-sidedness of the trade, but the reasoning behind it. Teams won’t be protected from making bad trades unless they are under new management.
+
+### Trade Restrictions
+There are some trade rules to keep in mind.
+- A free agent that has just signed with a team cannot be traded until after Week 4.
+- Draft picks can only be traded two years in advance.
+- There are no pick swaps, but there are pick protections.
+
+
+## Contracts
+
+### Contract Clauses
+
+#### No-Trade Clause
+- NTC must be vetoed within twenty-four hours of the trade being accepted by both teams. 
+- The roster and website are not to be edited until twenty-four hours after the trade has been announced, or the player has approved the trade.
+
+#### No-Cut Clause
+- A player with a NCC must request the release themselves with team approval.
+- If the player is inactive, they can be released with administrator approval.
+
+### Releasing Contracts
+- Active players must agree to being released and have administrator approval.
+- Inactive players can be released with administrator approval.
+- NCC (No Cut Clause) players can be released with administrator and player approval.
+
+### Restructuring Contracts
+A team can restructure one contract each off-season.
+- A restructure only changes the amount paid & clauses included.
+- A restructure does not change the length (use extensions for that).
+- A restructure requires player and administrator approval; don’t expect to abuse restructures as they must have a good reason behind them.
+
+## Blow It Up!
 A team can use an **'SOS Signal'** once every five seasons. The roster will be cleared and players will be put on the free agent market. Think of this action as filing bankruptcy. There are, however, some qualifications that must be met.
 - The team must have a losing record.
 - The team must have missed the playoffs two years straight.
 - The team must not have a super-maximum player signed.
-
-## Clauses
-**No-Trade Clause**
-- NTC must be vetoed within twenty-four hours of the trade being accepted by both teams. 
-- The roster and website are not to be edited until twenty-four hours after the trade has been announced, or the player has approved the trade.
-
-**No-Cut Clause**
-- A player with a NCC must request the release themselves with team approval.
-- If the player is inactive, they can be released with administrator approval.
-
-## Ownership
-**Do I have to manage my own player?**
-> No, you don't have to manage your own player like in other leagues.
 
 ## Job Safety
 Team manager jobs are generally safe unless you have a track record of unsuccessful seasons.
 - Managers will be fired & reevaluated after missing the playoffs for four straight years.
 - Managers will be fired & reevaluated after not winning a game in the regular season.
 
+**Do I have to manage my own player?**
+> No, you don't have to manage your own player like in other leagues.
