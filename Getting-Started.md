@@ -12,8 +12,8 @@ For a deeper dive into specific aspects, explore our comprehensive resources.
 
 * **[Currency](https://github.com/doublesync/TheRussellCup/wiki/Currency):** See how our currency system works.
 * **[Upgrading](https://github.com/doublesync/TheRussellCup/wiki/Upgrading):** Learn more about the upgrading process.
-* **[Rulebook](#):** View our official league rulebook.
-* **[Handbook](#):** Learn more about maintaining your position as a manager.
+* **[Rulebook](https://github.com/doublesync/TheRussellCup/wiki/Rulebook):** View our official league rulebook.
+* **[Handbook](https://github.com/doublesync/TheRussellCup/wiki/Handbook):** Learn more about maintaining your position as a manager.
 * **[Seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons):** View our official season process.
 * **[Veteran Years](https://github.com/doublesync/TheRussellCup/wiki/Veteran-Years):** View our regression system.
 
