@@ -58,5 +58,6 @@ There are no hard limits! Here's what sets our player creation apart.
 
 A sprinkle of anomaly can transform your player's trajectory.
 
-* **Unexpected Growth Spurt:**  Lady Luck might bless you with a random three-inch height boost!
-* **Financial Head Start:**  Anomalies come with a perk - a 25% increase in starting currency to fuel your player's development.
+* **Unexpected Growth Spurt:**  Lady Luck might bless you with a random height boost between (1-3) inches.
+* **Financial Head Start:**  Anomalies come with a perk - a 30% increase in starting currency to fuel your player's development.
+* **Genetic Freak:** Physical attributes will be increased randomly between (5-10).
