@@ -19,3 +19,6 @@ They are generated using [generate.ts](https://github.com/zengm-games/facesjs/bl
 - mouth
 - nose
 - smileLine
+
+### Stats Schema Test
+![Capture](https://github.com/doublesync/TheRussellCup/assets/80734143/7810b046-af0c-455f-a78f-1620542dbfa4)
