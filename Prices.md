@@ -24,7 +24,7 @@
 | Gold | 300 Skill Points	|
 | Hall of Fame | 600 Skill Points	|
 
-> As you can see, you don't want to get too greedy with the attributes. It may be nice to have a bunch of maxed out attributes, but badges are necessary as well. A year's worth of maximum earnings would allow you to buy six hall of fame badges, and one gold badge. Each hall of fame badge cost 15.4% of your potential yearly earnings.
+> As you can see, you don't want to get too greedy with the attributes. It may be nice to have a bunch of maxed out attributes, but badges are necessary as well. A year's worth of maximum earnings would allow you to buy six hall of fame badges, and one gold badge. Each hall of fame badge cost 12.34% of your potential yearly earnings.
 
 # Other Prices
 - Tendency upgrades cost (1) one Experience Point (per change).
