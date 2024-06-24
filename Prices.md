@@ -1,5 +1,7 @@
 ![](https://cdn0.sbnation.com/features/2013-NBA-Preview/east/header/header_bulls.jpg)
 
+> Huge thank you to bruhbruhbruh for re-designing my initially flawed prices!
+
 # Attribute Prices
 | Range     | Cost Per Point|
 |-----------|-------|
