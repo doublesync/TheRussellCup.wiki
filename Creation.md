@@ -13,7 +13,7 @@ Leave some aspects to fate! These player characteristics are randomly generated.
 
 * **Height in Harmony:** Heights are determined by position, ensuring a realistic range for point guards, centers, and everyone in between.
 * **Weight Within Reason:** Similar to height, weight is influenced by position, creating a believable physical build.
-* **Wingspan: A Reach for Greatness:** Wingspans are randomly assigned within a broad range (40-100), adding a unique element to each player. Your wingspan is also assigned an 'offset,' which is a random increment or decrement between (1, 3) to make sure people don't end up with the same wingspan numbers.
+* **Wingspan: A Reach for Greatness:** Wingspans are randomly assigned within a broad range (40-100), adding a unique element to each player.
 * **A Signature Shot:** Based on your player's height, a jump shot animation is automatically assigned. Don't worry, you can personalize this later with earned XP!
 
 ### Height Logic
