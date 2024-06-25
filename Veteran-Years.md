@@ -28,3 +28,8 @@ There's a slim chance you will have a career-ending injury as a veteran player. 
 | 10 | 5% |
 | 11 | 9% |
 | 12 | 10% |
+
+### Retirements
+This isn't only applicable to veterans, but all players.
+- You cannot retire while on a contract unless you have your team's consent.
+- You cannot retire in the middle of the season.
