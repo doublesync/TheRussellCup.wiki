@@ -15,9 +15,9 @@ Manager points are like a **performance score**. By winning games, developing pl
 ### Player Development
 - Player Improvement (PI): +3 points per player for significant improvement (as determined by evaluation board).
 ### Management Decisions
-- Good Trade: +5 points (evaluation process to be defined)
-- Bad Trade: -5 points (evaluation process to be defined)
-- Active Management: +5 points (criteria for "active" to be defined)
+- Good Trade: +5 points (decided by evaluation committee)
+- Bad Trade: -5 points (decided by evaluation committee)
+- Active Management: +5 points (decided by evaluation committee)
 
 ## Evaluation Process
 - At the end of the season, managers' points are calculated based on their performance across all metrics.
