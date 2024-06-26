@@ -46,9 +46,6 @@ A team can use an **Blow It Up!** once every five seasons. The roster will be cl
 - The team must not have a super-maximum player signed.
 
 ## Job Safety
-Team manager jobs are generally safe unless you have a track record of unsuccessful seasons.
-- Managers will be fired & reevaluated after missing the playoffs for four straight years.
-- Managers will be fired & reevaluated after not winning a game in the regular season.
 
-**Do I have to manage my own player?**
-> No, you don't have to manage your own player like in other leagues.
+### Evaluations
+Head over to our [Evaluations](https://github.com/doublesync/TheRussellCup/wiki/Evaluations/) page to see more information on manage evaluations and job safety.
