@@ -21,7 +21,7 @@ Manager points are like a **performance score**. By winning games, developing pl
 
 ## Evaluation Process
 - At the end of the season, managers' points are calculated based on their performance across all metrics.
-- Managers below 10MP will be released by their team owner if there are other managers being waitlisted; some may be saved by the evaluation committee if there is good reason.
+- Managers at-or-below 10MP will be released by their team owner if there are other managers being waitlisted; some may be saved by the evaluation committee if there is good reason.
 - Managers at-or-above 70MP will receive awards based on the season. These awards are decided on by the evaluation committee.
 
 ### Losing Season with High MP
