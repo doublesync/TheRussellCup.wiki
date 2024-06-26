@@ -1,5 +1,3 @@
-This document outlines a point-based system for evaluating managers in your basketball simulation league, considering team performance, player development, and overall management decisions. The system aims to assess a manager's effectiveness and determine their compensation and job security.
-
 # Manager Points
 
 ## Metrics and Points
