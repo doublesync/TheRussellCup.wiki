@@ -47,3 +47,6 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 
 # Non Media Jobs
 These are jobs that will pay you XP to complete (to purchase gear, animations, and tendencies).
+
+# Real Purchases
+- Boosts can be bought for 2000XP/boost (up to 4000XP/month).
