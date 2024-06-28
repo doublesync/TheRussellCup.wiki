@@ -36,3 +36,8 @@ In the next season, their MP will **reset to 50 points**. This gives them a fres
 * Provides a data-driven approach to manager evaluation.
 * Incentivizes managers to build competitive teams and develop players.
 * Encourages active participation and informed decision-making.
+
+## Ownership
+Each team has ownership they need to tend to. Each owner has their own importances. Meeting or not meeting those importances could be the difference in 1-5 Manager Points. You can see our current [ownership information](https://docs.google.com/spreadsheets/d/14w2L1kSfNrw2BWuaHjfnImSzoaaGN20jp_VGTVJQksg/edit?usp=sharing) in Google Sheets.
+
+
