@@ -4,4 +4,11 @@
 
 |  Team  | Manager  |
 | :------------: | :------------: |
-| San Antonio Spurs  | [doublesync](https://therussellcup-0fd94cc06e82.herokuapp.com/users/profile/1/)  |
+| San Antonio Spurs  | Archie Hermann  |
+| Minnesota Timberwolves | AC Abass III |
+| Los Angeles Clippers | Miles Winston |
+| Los Angeles Lakers | Jay Lus |
+| Washington Wizards | Henny God |
+| Phoenix Suns | Toa Brown |
+| Toronto Raptors | Leo Gagnon |
+| Miami Heat | Kenan |
