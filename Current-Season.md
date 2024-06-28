@@ -12,3 +12,6 @@
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
 | Miami Heat | Kenan |
+
+## Ownership Information
+Here is our [ownership sheet](https://docs.google.com/spreadsheets/d/14w2L1kSfNrw2BWuaHjfnImSzoaaGN20jp_VGTVJQksg/edit?usp=sharing).
