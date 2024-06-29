@@ -63,8 +63,12 @@ A sprinkle of anomaly can transform your player's trajectory.
 * **Genetic Freak:** Physical attributes will be increased randomly between (5-10).
 
 ## Positional Limits
-PG - Must be in position or at-or-under 6'5. 
+PG - Must be in position or at-or-under 6'5.
+
 SG - Must be in position or at-or-under 6'8. 
-SF - Must be in position or at-or-under 6'10. 
+
+SF - Must be in position or at-or-under 6'10.
+ 
 PF - Must be in position or at-or-under 7'0. 
+
 C - It doesn't matter! 
