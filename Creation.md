@@ -61,3 +61,19 @@ A sprinkle of anomaly can transform your player's trajectory.
 * **Unexpected Growth Spurt:**  Lady Luck might bless you with a random height boost between (1-3) inches.
 * **Financial Head Start:**  Anomalies come with a perk - a 30% increase in starting currency to fuel your player's development.
 * **Genetic Freak:** Physical attributes will be increased randomly between (5-10).
+
+## Positional Limits
+PG
+- Must be in position or at-or-under 6'5.
+
+SG
+- Must be in position or at-or-under 6'8.
+
+SF
+- Must be in position or at-or-under 6'10.
+
+PF
+- Must be in position or at-or-under 7'0.
+
+C
+- It doesn't matter!
