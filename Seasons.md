@@ -8,4 +8,8 @@
 - A playoff bracket with six qualifying teams (based on regular season and play-in results).
 - Playoff series' are each five games long.
 
+## Game Settings
+- 7 Minute Quarters
+- Dynamic, Do Not Repeat
+
 > There may be some other details that fit in here, so let me know.
