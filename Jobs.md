@@ -6,6 +6,7 @@
 - A player can have as many jobs as they'd like as long as they are active in those jobs.
 - The current game week is hard-coded and is changed after each week passes.
 - Earning limits are validated when there is an attempted payment, so you won't be able to receive a payment if you have already earned too much money.
+- Players can still complete jobs for XP if they have surpassed their SP limit; the value paid in XP should be 70% more than the value would have been in SP form. You can calculate that [here](https://www.calculateme.com/math/percent-change/70-percent-more-than-50).
 
 **Why can I only earn 1,620SP each season?**
 > It's equivalent to half of the money you'd earn on a supermax contract.
