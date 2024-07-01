@@ -8,13 +8,13 @@
 | Minnesota Timberwolves | AC Abass III |
 | Los Angeles Clippers | Miles Winston |
 | Los Angeles Lakers | Jay Lus |
-| Washington Wizards | Henny God |
+| Washington Wizards | Anthony Simmons |
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
 | Miami Heat | Kenan |
 
 ### Waitlisted Managers
-- Anthony Simmons (starchychaff)
+- OTMXDUKE
 - JM2N
 
 ## Ownership Information
