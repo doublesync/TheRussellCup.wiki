@@ -3,7 +3,7 @@ Surge is our development league. Players who aren't drafted will likely end up h
 # Current Season
 Here are our current teams & managers for this season.
 
-- **Brooklyn Nets** | Jauvy Campbell
+- **Detroit Pistons** | Jauvy Campbell
 - **Golden State Warriors** | Adrian Higgins
 - OTMXDUKE, N/A
 - Ha'Des Davis, N/A
