@@ -3,6 +3,13 @@ Surge is our development league. Players who aren't drafted will likely end up h
 # Current Season
 Here are our current teams & managers for this season.
 
+- Jauvy Campbell
+- Adrian Higgins
+- OTMXDUKE
+- Ha'Des Davis
+
+
+
 # Benefits
 - A player's first year in Surge does not count towards their [Veteran Years](https://github.com/doublesync/TheRussellCup/wiki/Veteran-Years).
 - You get to upgrade your player and come into the league playing better than you normally would have.
