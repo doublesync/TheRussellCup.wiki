@@ -6,7 +6,7 @@ Here are our current teams & managers for this season.
 - **Detroit Pistons** | Jauvy Campbell
 - **Golden State Warriors** | Adrian Higgins
 - OTMXDUKE, N/A
-- Ha'Des Davis, N/A
+- **Charlotte Hornets** | Ha'Des Davis
 
 
 
