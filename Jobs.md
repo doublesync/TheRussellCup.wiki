@@ -52,5 +52,8 @@ These are jobs that will pay you XP to complete (to purchase gear, animations, a
 - Media Jobs
     - Media jobs will pay you 70% more XP than the value of your media post in SP when you have surpassed your weekly SP limit.
 
+- Promotions
+    - Most promotions will pay you XP for completing them with quality.
+
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
