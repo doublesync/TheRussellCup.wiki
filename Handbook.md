@@ -37,6 +37,7 @@ There are some trade rules to keep in mind.
 - Surge players can be called up on a first-come-first-serve basis.
 - Surge players are always on one-year deals unless extended by a team.
 - Surge players cannot be extended in the same year you called them up.
+- Surge teams can choose one player to restrict from call-ups.
 
 ### Restructuring Contracts
 A team can restructure one contract each off-season.
