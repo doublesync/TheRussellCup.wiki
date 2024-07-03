@@ -33,6 +33,11 @@ There are some trade rules to keep in mind.
 - Inactive players can be released with administrator approval.
 - NCC (No Cut Clause) players can be released with administrator and player approval.
 
+### Signing Surge Players
+- Surge players can be called up on a first-come-first-serve basis.
+- Surge players are always on one-year deals unless extended by a team.
+- Surge players cannot be extended in the same year you called them up.
+
 ### Restructuring Contracts
 A team can restructure one contract each off-season.
 - A restructure only changes the amount paid & clauses included.
