@@ -55,5 +55,8 @@ These are jobs that will pay you XP to complete (to purchase gear, animations, a
 - Promotions
     - Most promotions will pay you XP for completing them with quality.
 
+- Managing
+    - Managers get paid in XP.
+
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
