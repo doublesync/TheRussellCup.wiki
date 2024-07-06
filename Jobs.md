@@ -11,6 +11,12 @@
 **Why can I only earn 1,620SP each season?**
 > It's equivalent to half of the money you'd earn on a supermax contract.
 
+# Media Grades
+Each game week, job leaders will go through their channel and grade each post. At the end of the game week, staff members with payment privileges will payout based on the grades.
+- A Grade (Excellent): 45 SP
+- B Grade (Good): 30 SP
+- C Grade (Average): 20 SP
+
 # Media Jobs
 These are jobs that will pay you SP to complete (to purchase attributes, and badges).
 
