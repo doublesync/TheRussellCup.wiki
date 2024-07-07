@@ -30,6 +30,7 @@ There are some trade rules to keep in mind.
 
 ### Releasing Contracts
 - Active players must agree to being released and have administrator approval.
+- Active players cannot be released if they make more than the minimum.
 - Inactive players can be released with administrator approval.
 - NCC (No Cut Clause) players can be released with administrator and player approval.
 
