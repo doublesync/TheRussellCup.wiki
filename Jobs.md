@@ -63,6 +63,8 @@ These are jobs that will pay you XP to complete (to purchase gear, animations, a
 
 - Managing
     - Managers get paid in XP.
+        - Main league managers get 300XP.
+        - Surge manager gets 400XP.
 
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
