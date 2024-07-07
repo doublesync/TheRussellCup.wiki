@@ -29,6 +29,7 @@ There are some trade rules to keep in mind.
 - If the player is inactive, they can be released with administrator approval.
 
 ### Releasing Contracts
+- Any player can be released in the first season (even on the $240 contract).
 - Active players must agree to being released and have administrator approval.
 - Active players cannot be released if they make more than the minimum.
 - Inactive players can be released with administrator approval.
