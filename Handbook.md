@@ -40,6 +40,10 @@ There are some trade rules to keep in mind.
 - Surge players cannot be extended in the same year you called them up.
 - Surge teams can choose one player to restrict from call-ups.
 
+### Signing Free Agents
+- Surge has first-dibs on players who were created in the middle of the current season; three-hour wait-time to see if anyone manager is interested in the player.
+- Surge does not have first-dibs on players who are simply free agents (created before the most previous draft).
+
 ### Restructuring Contracts
 A team can restructure one contract each off-season.
 - A restructure only changes the amount paid & clauses included.
