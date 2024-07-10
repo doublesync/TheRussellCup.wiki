@@ -45,6 +45,10 @@ There are some trade rules to keep in mind.
 - Surge does not have first-dibs on players who are simply free agents (created before the most previous draft).
 - Only Surge teams can sign a mid-season anomaly creation.
 
+### Waiver Order
+- Mid-season player creations can be 'claimed.' This means that they don't have a choice in team. Priority for claims depends on the current waiver order.
+- Surge does not have a waiver order, claims run on a first-come-first-serve basis.
+
 ### Restructuring Contracts
 A team can restructure one contract each off-season.
 - A restructure only changes the amount paid & clauses included.
