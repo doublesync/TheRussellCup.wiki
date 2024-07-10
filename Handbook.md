@@ -49,6 +49,8 @@ There are some trade rules to keep in mind.
 - Mid-season player creations can be 'claimed.' This means that they don't have a choice in team. Priority for claims depends on the current waiver order.
 - Surge does not have a waiver order, claims run on a first-come-first-serve basis.
 
+> It's important to understand that mid-season creations are players that were creation in the current season, and were created after the most previous draft ONLY.
+
 ### Restructuring Contracts
 A team can restructure one contract each off-season.
 - A restructure only changes the amount paid & clauses included.
