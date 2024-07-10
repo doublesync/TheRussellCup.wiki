@@ -60,3 +60,7 @@ A team can use an **Blow It Up!** once every five seasons. The roster will be cl
 
 ### Evaluations
 Head over to our [Evaluations](https://github.com/doublesync/TheRussellCup/wiki/Evaluations/) page to see more information on manage evaluations and job safety.
+
+### Banned Playbooks
+- '13 Heat
+- '08 Rockets
