@@ -1,7 +1,7 @@
 ![An NBA banner](https://nbajerseyfast.files.wordpress.com/2013/05/cropped-banner-nba.jpg)
 
 Managing a successful team is hard work. Follow our handbook to progress your skills and lead your team to the championship.
-- Most of this information is also in our [Official Guide](https://docs.google.com/document/d/1XOTo5SRCeny5tiMV8OUxS8Gsoj14qi_B2R5Q1y72Ct4/edit?usp=sharing).
+- Most of this information is also in our [Official Guide](https://docs.google.com/document/d/1XOTo5SRCeny5tiMV8OUxS8Gsoj14qi_B2R5Q1y72Ct4/edit?usp=sharing). *(outdated)*
 - Take a look at our [Salary Cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
 
 ## Trades
