@@ -16,6 +16,7 @@ Each game week, job leaders will go through their channel and grade each post. A
 - A Grade (Excellent): 45 SP
 - B Grade (Good): 30 SP
 - C Grade (Average): 20 SP
+- Bonuses up to 10SP/post based on performance.
 
 # Media Jobs
 These are jobs that will pay you SP to complete (to purchase attributes, and badges).
@@ -25,15 +26,19 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 
 - League Streamer
     - This jobs requires you to stream league games, it's self-explanatory.
+        - 45SP/game streamed. (5SP bonus for each consecutive game streamed; must have approval)
+        - 80XP/game streamed.
+        - 5SP bonus/game after 10+ games streamed on the season.
 
 - Roster Manager
     - This job requires you to manage the current roster for game streams. This job may overpay if employees are scarce.
+        - 2SP/upgrade. (3SP bonus for 20+ total upgrades, must submit a screenshot)
+        - 3SP/team-log. (3SP bonus for more than 10+ changes, must submit a screenshot)
 
 - Stat Manager
-    - This job requires you to input statistics from game box scores. This job may overpay if employees are scarce.
-
-- Style Guider
-    - This jobs requires you to upkeep and enforce the league's style guide.
+    - This job requires you to input statistics from game box scores.
+        - 30SP/game logged. (5SP bonus/game after 10+ games logged in one season)
+        - 70XP/game logged. 
 
 - Media Member
 
@@ -51,20 +56,18 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 - Job Leader
     - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
     - You will have the ability to mark media posts for payment on the website.
+    - You will be paid 200XP every Monday & Friday.
 
 # Non Media Jobs
 These are jobs that will pay you XP to complete (to purchase gear, animations, and tendencies).
-
-- Media Jobs
-    - Media jobs will pay you 70% more XP than the value of your media post in SP when you have surpassed your weekly SP limit.
 
 - Promotions
     - Most promotions will pay you XP for completing them with quality.
 
 - Managing
     - Managers get paid in XP.
-        - Main league managers get 300XP.
-        - Surge manager gets 400XP.
+        - League managers get 300XP every Monday & Friday.
+        - Surge managers gets 400XP every Monday & Friday.
 
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
