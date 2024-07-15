@@ -4,9 +4,14 @@
 - An eighteen game season with eight teams (there are no conferences/divisions)
 - An All-Star break after the thirteenth week.
 - A trade, contract extension, and call-up deadline after the fourteenth week.
-- A play-in series if the seventh seed is within two games of the sixth seed.
+- A play-in series.
 - A playoff bracket with six qualifying teams (based on regular season and play-in results).
 - Playoff series' are each five games long.
+
+## Play-In Series
+- (4) plays (5) for the (4) seed.
+- (5) plays (6) to qualify for the next game.
+- Loser of (4/5) game players Winner of (5/6) game for the (6) seed.
 
 ## Game Settings
 - 7 Minute Quarters
