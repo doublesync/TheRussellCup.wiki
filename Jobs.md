@@ -34,6 +34,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
     - This job requires you to manage the current roster for game streams. This job may overpay if employees are scarce.
         - 2SP/upgrade. (3SP bonus for 20+ total upgrades, must submit a screenshot)
         - 3SP/team-log. (3SP bonus for more than 10+ changes, must submit a screenshot)
+        - 20SP/created-player. (10/SP bonus/player after 8+ players created on the season.)
 
 - Stat Manager
     - This job requires you to input statistics from game box scores.
