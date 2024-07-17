@@ -27,6 +27,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 - League Streamer
     - This jobs requires you to stream league games, it's self-explanatory.
         - 45SP/game streamed. (5SP bonus for each consecutive game streamed; must have approval)
+            - A bonus of 10SP if the game needs defensive settings set.
         - 80XP/game streamed.
         - 5SP bonus/game after 10+ games streamed on the season.
 
