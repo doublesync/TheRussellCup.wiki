@@ -29,7 +29,7 @@ Manager points are like a **performance score**. By winning games, developing pl
 When a manager has a losing season, **but their MP is still over 50.**
 
 #### Outcome
-In the next season, their MP will **reset to 50 points**. This gives them a fresh start despite the losing season,  considering their overall good performance reflected in the high MP. However, each championship won within the manager's tenure with the team will add 25MP to the starting value of 50.
+In the next season, their MP will **reset to 50 points**. This gives them a fresh start despite the losing season,  considering their overall good performance reflected in the high MP. However, each championship won within a manager's tenure with their team will add 25MP to the starting value of 50.
 
 ##  Benefits
 
