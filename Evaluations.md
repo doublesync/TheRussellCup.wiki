@@ -11,6 +11,7 @@ Manager points are like a **performance score**. By winning games, developing pl
 - Championship Win (CW): +10 points for winning the championship
 - Losing Season (LS): -10 points for finishing with a negative win-loss record
 - Swept in Playoffs (SP): -5 points for losing a playoff series without winning any games
+- Missing the Playoffs (MPL): -5 points for totally missing the playoffs.
 
 ### Player Development
 - Player Improvement (PI): +3 points per player for significant improvement (as determined by evaluation board).
