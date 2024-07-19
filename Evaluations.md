@@ -9,7 +9,6 @@ Manager points are like a **performance score**. By winning games, developing pl
 - Playoff Appearance (PA): +10 points for reaching playoffs
 - Finals Appearance (FA): +10 points for reaching championship series
 - Championship Win (CW): +25 points for winning the championship
-    - These points do not get reset after a losing season.
 - Losing Season (LS): -10 points for finishing with a negative win-loss record
 - Swept in Playoffs (SP): -5 points for losing a playoff series without winning any games
 - Missing the Playoffs (MPL): -5 points for totally missing the playoffs.
@@ -30,7 +29,7 @@ Manager points are like a **performance score**. By winning games, developing pl
 When a manager has a losing season, **but their MP is still over 50.**
 
 #### Outcome
-In the next season, their MP will **reset to 50 points**. This gives them a fresh start despite the losing season,  considering their overall good performance reflected in the high MP. However, manager points gained from winning a championship do not reset, they will stay listed on the evaluation list.
+In the next season, their MP will **reset to 50 points**. This gives them a fresh start despite the losing season,  considering their overall good performance reflected in the high MP. However, each championship won within the manager's tenure with the team will add 25MP to the starting value of 50.
 
 ##  Benefits
 
