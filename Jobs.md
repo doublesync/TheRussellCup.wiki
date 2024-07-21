@@ -68,8 +68,8 @@ These are jobs that will pay you XP to complete (to purchase gear, animations, a
 
 - Managing
     - Managers get paid in XP.
-        - League managers get 300XP every Monday & Friday.
-        - Surge managers gets 400XP every Monday & Friday.
+        - League managers get 50SP & 300XP every Monday & Friday.
+        - Surge managers gets 60SP & 400XP every Monday & Friday.
 
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
