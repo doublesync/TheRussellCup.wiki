@@ -4,9 +4,9 @@ Surge is our development league. Players who aren't drafted will likely end up h
 Here are our current teams & managers for this season.
 
 - **Detroit Pistons** | Jauvy Campbell
-- **Golden State Warriors** | Houston Rockets
+- **Golden State Warriors** | 
 - **Orlando Magic** | OTMXDUKE
-- **Charlotte Hornets** | Ha'Des Davis
+- **Charlotte Hornets** | 
 
 
 
