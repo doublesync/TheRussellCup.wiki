@@ -4,6 +4,10 @@ Managing a successful team is hard work. Follow our handbook to progress your sk
 - Most of this information is also in our [Official Guide](https://docs.google.com/document/d/1XOTo5SRCeny5tiMV8OUxS8Gsoj14qi_B2R5Q1y72Ct4/edit?usp=sharing). *(outdated)*
 - Take a look at our [Salary Cap](https://github.com/doublesync/TheRussellCup/wiki/Currency#salary-cap) page.
 
+## Logs
+- Team Logs are always due at 1PM EST time unless explicitly told otherwise by league administrators.
+- You can change player touches & playtypes, team playbooks & settings/sliders, and many more things!
+
 ## Trades
 
 ### Trade Approval
