@@ -59,7 +59,7 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
 - Job Leader
     - This job requires you to lead a media company and decide on media pay in the most fair and unbiased way possible.
     - You will have the ability to mark media posts for payment on the website.
-    - You will be paid 200XP every Monday & Friday.
+    - You will be paid 500XP every Sunday.
 
 # Non Media Jobs
 These are jobs that will pay you XP to complete (to purchase gear, animations, and tendencies).
@@ -69,8 +69,8 @@ These are jobs that will pay you XP to complete (to purchase gear, animations, a
 
 - Managing
     - Managers get paid in XP.
-        - League managers get 50SP & 300XP every Monday & Friday.
-        - Surge managers gets 60SP & 400XP every Monday & Friday.
+        - League managers get 100SP & 600XP every Sunday.
+        - Surge managers gets 120SP & 800XP every Sunday.
 
 # Real Purchases
 - Boosts can be bought for 2000XP/boost (up to 4000XP/month).
