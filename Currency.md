@@ -25,9 +25,15 @@ Our league operates with a clear salary cap of $1,200. This dictates the total a
 
 **Contract Tiers**
 
-* **Minimum ($150):** Reserved for players with less than two years of experience. 
-* **Maximum ($400):** Requires two years of experience and an All-Star Game appearance (current or previous season).
-* **Supermax ($600):** The pinnacle of contracts, awarded to players meeting maximum criteria AND winning MVP/DPOY (current or previous season).
+Here's how the old contract rules will be updated based on the new ones from the image:
+
+**New Rules:**
+
+* **Minimum ($150–$300):** All players are eligible. No specific experience or achievements are required.
+* **Tier 1 ($300–$350):** Players must have played at least one season.
+* **Tier 2 ($350–$400):** Players must have played at least two seasons.
+* **Tier 3 ($400–$500):** Players must have played at least two seasons and must have an All-Star or 2nd Team All-League appearance.
+* **Supermax ($500–$600):** Players must have played at least two seasons and must have a 1st Team All-League appearance or a major award win (e.g., MVP, DPOY).
 
 **Staying Within the Cap**
 
