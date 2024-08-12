@@ -63,12 +63,12 @@ A sprinkle of anomaly can transform your player's trajectory.
 * **Genetic Freak:** Physical attributes will be increased randomly between (5-10).
 
 ## Positional Limits
-PG - Must be in position or at-or-under 6'5.
+**📢 Announcement: New Positional Height Limits 📏**
 
-SG - Must be in position or at-or-under 6'8. 
+Attention, managers! 🚨 As we continuously strive to enhance our league's competitive balance, we've implemented new positional height limits starting this season. Please ensure your rosters adhere to these updated guidelines:
 
-SF - Must be in position or at-or-under 6'10.
- 
-PF - Must be in position or at-or-under 7'0. 
-
-C - It doesn't matter! 
+- **🧑‍✈️ Point Guard (PG):** Maximum height of 6'5"
+- **🏀 Shooting Guard (SG):** Maximum height of 6'7"
+- **🛡️ Small Forward (SF):** Maximum height of 6'9"
+- **💪 Power Forward (PF):** Maximum height of 6'11"
+- **👑 Center (C):** No maximum height.
