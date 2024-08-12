@@ -69,3 +69,14 @@ Upon payout, contracts are divided between SP and XP (30/70 split).
 | Player 1 | $600 | 180SP | 420XP |
 
 Remember, a strong financial strategy is key to building a championship team. Let the games begin!
+
+## Drafted Rookie Contracts
+
+**📢 Announcement: Drafted Rookie Contracts 💰**
+
+Exciting news for all managers! 🚀 Starting this season, all drafted rookies will come with the following contract details:
+
+- **💵 Cap Hit:** $150
+- **💸 Salary:** $240
+
+This new structure is designed to give our rookies a fair start while maintaining cap balance across the league. Make sure to plan your finances accordingly! 📊
