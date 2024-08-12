@@ -72,3 +72,8 @@ Attention, managers! 🚨 As we continuously strive to enhance our league's comp
 - **🛡️ Small Forward (SF):** Maximum height of 6'9"
 - **💪 Power Forward (PF):** Maximum height of 6'11"
 - **👑 Center (C):** No maximum height.
+
+# Mandatory Surge Service
+**📢 Announcement: Mandatory Year in the Surge for New Players 🚀**
+
+Attention! 🎯 All new players created after the **Season 2 Draft** will now be required to play a mandatory year in the Surge before joining a team. This policy ensures that these players develop their skills and are fully prepared for the competitive intensity of our league. 
