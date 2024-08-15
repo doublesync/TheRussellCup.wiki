@@ -73,6 +73,8 @@ Attention, managers! 🚨 As we continuously strive to enhance our league's comp
 - **💪 Power Forward (PF):** Maximum height of 6'11"
 - **👑 Center (C):** No maximum height.
 
+> There may be occurrences of players being taller than the limit, which is okay, as long as they are within that position.
+
 # Mandatory Surge Service
 **📢 Announcement: Mandatory Year in the Surge for New Players 🚀**
 
