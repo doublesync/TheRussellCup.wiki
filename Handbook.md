@@ -45,9 +45,26 @@ There are some trade rules to keep in mind.
 - Surge teams can choose one player to restrict from call-ups.
 
 ### Signing Free Agents
+
+### In-Season
 - Surge has first-dibs on players who were created in the middle of the current season; three-hour wait-time to see if anyone manager is interested in the player.
 - Surge does not have first-dibs on players who are simply free agents (created before the most previous draft).
 - Only Surge teams can sign a mid-season anomaly creation.
+
+### Free Agency
+# Free Agency
+
+Congratulations to those who were drafted, and hey, if you weren't, you could potentially find a spot in free agency! Free Agency begins at 12PM EST.
+
+### ⏳ Backtracking Accepted Offers
+
+Players can backtrack on an accepted offer under certain conditions, based on the time zone difference between the manager whose offer they accepted and the manager whose offer they want to accept instead.
+
+- **1-3 hours apart:** The player has 1 hour to backtrack.
+- **3-8 hours apart:** The player has 5 hours to backtrack.
+- **9+ hours apart:** The player has 8 hours to backtrack.
+
+A player can only backtrack if they have another offer to accept, and the time limit depends on the time zone difference between the two managers.
 
 ### Waiver Order
 - Mid-season player creations can be 'claimed.' This means that they don't have a choice in team. Priority for claims depends on the current waiver order.
