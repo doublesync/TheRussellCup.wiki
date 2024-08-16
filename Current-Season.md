@@ -5,19 +5,16 @@
 |  Team  | Manager  |
 | :------------: | :------------: |
 | San Antonio Spurs  | Archie Hermann  |
-| Minnesota Timberwolves | AC Abass III |
+| Minnesota Timberwolves | PJ Irving |
 | Los Angeles Clippers | Miles Winston |
 | Los Angeles Lakers | Jay Lus |
-| Washington Wizards | Anthony Simmons |
+| Washington Wizards | Trey McWilliams |
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
-| Miami Heat | Kenan |
+| Miami Heat | Tenn Chayn |
 
 ### Waitlisted Managers
-- OTMXDUKE
-- JM2N
-- DTAE_11
-- DC Kelly
+- We do not waitlist managers anymore, we choose from the best available.
 
 ## Ownership Information
 Here is our [ownership sheet](https://docs.google.com/spreadsheets/d/14w2L1kSfNrw2BWuaHjfnImSzoaaGN20jp_VGTVJQksg/edit?usp=sharing).
