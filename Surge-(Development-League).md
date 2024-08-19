@@ -5,7 +5,7 @@ Here are our current teams & managers for this season.
 
 - **Detroit Pistons** | Jauvy Campbell
 - **Golden State Warriors** | DC Kelly Jr.
-- **Orlando Magic** | OTMXDUKE
+- **Orlando Magic** | Raito Kanashimi
 - **Charlotte Hornets** | Rasheed Green
 
 
