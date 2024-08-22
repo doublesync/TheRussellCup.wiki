@@ -9,7 +9,7 @@ Logs encourage a manager's team to play a certain way, and we want to make sure 
 - **Max Limit:** Set your team's 'Run Plays' to no more than **70**. Let's keep the game fluid and dynamic!
 
 ### 🔄 **Playtypes**: 
-- **Full Setup Required:** Every player must have all **four playtypes** filled in. This ensures a well-rounded and versatile team strategy.
+- **Full Setup Required:** Every player must have the top **three playtypes** filled in. This ensures a well-rounded and versatile team strategy.
 
 ### 📚 **Playbook Restrictions**: 
 - **Banned Playbooks:** The following playbooks are **banned**:
