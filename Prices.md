@@ -33,6 +33,3 @@
 - Animations cost (100) one-hundred Experience Points (per change).
 - Player gear dynamically releases in our Discord server and is available for purchase at limited times through the season. They will usually cost around (300) three-hundred Experience Points.
 
-# Mock Career
-This is a five-season career path for a mock player to show you how your career could go as a max earner.
-
