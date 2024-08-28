@@ -39,17 +39,15 @@ There are some trade rules to keep in mind.
 - NCC (No Cut Clause) players can be released with administrator and player approval.
 
 ### Signing Surge Players
-- Surge players can be called up on a first-come-first-serve basis.
-- Surge players are always on one-year deals unless extended by a team.
-- Surge players cannot be extended in the same year you called them up.
-- Surge teams can choose one player to restrict from call-ups.
+- Surge players can be called up on a first-come-first-serve basis (if they are not rookies).
+- Surge players are always on one-year minimum ($150) deals.
+- Surge teams may veto up to two call-up requests per season (protections do not exist anymore).
 
 ### Signing Free Agents
 
 ### In-Season
-- Surge has first-dibs on players who were created in the middle of the current season; three-hour wait-time to see if anyone manager is interested in the player.
-- Surge does not have first-dibs on players who are simply free agents (created before the most previous draft).
-- Only Surge teams can sign a mid-season anomaly creation.
+- Teams may 'claim' players for the minimum contract amount ($150) based on waiver order (a team can use their waiver order priority against another team for up to one game week or when the player is added onto he roster).
+- Teams may not sign rookies as they must play a mandatory season in the Surge league.
 
 ### Free Agency
 # Free Agency
