@@ -42,6 +42,7 @@ There are some trade rules to keep in mind.
 - Surge players can be called up on a first-come-first-serve basis (if they are not rookies).
 - Surge players are always on one-year minimum ($150) deals.
 - Surge teams may veto up to two call-up requests per season (protections do not exist anymore).
+    - A main league team cannot 'spam' call-up requests -- once a request has been vetoed that team cannot call-up request that player again within the same season.
 
 ### Signing Free Agents
 
