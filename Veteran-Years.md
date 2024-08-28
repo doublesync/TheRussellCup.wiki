@@ -6,8 +6,8 @@ Here's a breakdown of the regression system in our league.
 
 **Career Stages**
 
-* **Regular Years (Years 1-8):** Players can actively develop their skills and attributes.
-* **Veteran Years (Years 9-12):** Players experience a natural decline in abilities.
+* **Regular Years (Years 1-4):** Players can actively develop their skills and attributes.
+* **Veteran Years (Years 5-8):** Players experience a natural decline in abilities.
 
 **Veteran Year Regression**
 
@@ -24,10 +24,10 @@ There's a slim chance you will have a career-ending injury as a veteran player. 
 
 | Season | Injury Risk |
 |--------|-------------|
-|   9    | 1% |
-| 10 | 5% |
-| 11 | 9% |
-| 12 | 10% |
+|   5    | 1% |
+| 6| 5% |
+| 7 | 9% |
+| 8 | 10% |
 
 ### Retirements
 This isn't only applicable to veterans, but all players.
