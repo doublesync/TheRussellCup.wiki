@@ -4,7 +4,7 @@ Surge is our development league. Players who aren't drafted will likely end up h
 Here are our current teams & managers for this season.
 
 - **Detroit Pistons** | Raito Kanashimi
-- **Golden State Warriors** | DC Kelly Jr.
+- **Golden State Warriors** | Demantri Johnson
 - **Orlando Magic** | AC Abass III
 - **Charlotte Hornets** | Rasheed Green
 
