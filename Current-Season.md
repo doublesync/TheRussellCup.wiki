@@ -8,7 +8,7 @@
 | Minnesota Timberwolves | PJ Irving |
 | Los Angeles Clippers | Miles Winston |
 | Los Angeles Lakers | Jay Lus |
-| Washington Wizards | Trey McWilliams |
+| Washington Wizards | DC Kelly Jr. |
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
 | Miami Heat | Tenn Chayn |
