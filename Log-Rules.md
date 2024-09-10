@@ -19,7 +19,7 @@ Logs encourage a manager's team to play a certain way, and we want to make sure 
 ### 🎯 **Touches**:
 - **Max Limit:** A player's 'Touches' may not exceed **90** unless they have won a **major award**. Let's share the ball and keep the team spirit alive!
 
-### Defensive Settings
+# ⚙️ Defensive Settings
 
 > This is a main league feature only.
 
