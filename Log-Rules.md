@@ -19,6 +19,87 @@ Logs encourage a manager's team to play a certain way, and we want to make sure 
 ### 🎯 **Touches**:
 - **Max Limit:** A player's 'Touches' may not exceed **90** unless they have won a **major award**. Let's share the ball and keep the team spirit alive!
 
+### Defensive Settings
+
+> This is a main league feature only.
+
+### How does this work?
+
+You can choose between five defensive options.
+- Automatic
+- No Threes
+- Shrink Floor
+- Stay Home
+- Switch
+
+### Streamers
+- You must go into EACH player and apply the settings for each player. If you only change the Team Focus it will change for both teams (it's a glitch).
+- You will be paid 10SP more if one team uses defensive options.
+- You will be paid 20SP more if both teams use defensive options.
+
+## Available Options & How To Set Them In-Game
+
+### Automatic
+- Leave everything the same.
+
+### No Threes
+- On-Ball Pressure = Tight
+- Off-Ball Pressure = Deny Ball
+- On-Ball Screen = Switch
+- Off-Ball Screen = Switch
+- Drive Help Rules = No Help
+
+### Shrink Floor
+- On-Ball Pressure = Moderate
+- Off-Ball Pressure = Gap
+- On-Ball Screen = Switch
+- Off-Ball Screen = Go Under
+
+### Stay Home
+- On-Ball Pressure = Moderate
+- Off-Ball Pressure = Tight
+- On-Ball Screen = Go Under
+- Hedge = Catch Hedge
+- Off-Ball Screen  = Go Under
+
+### Switch
+- On-Ball Pressure = Moderate
+- Off-Ball Pressure = Moderate
+- On-Ball Screen = Switch
+- Off-Ball Screen = Switch
+
+## Can I use custom defensive options?
+
+**FOR THESE YOU MUST LIST THE SPECIFIC PLAYERS YOU WANT THEM ON.**
+
+Yes, but only a select few.
+
+- Down Screen
+    - Go Over
+    - Go Under
+    - Switch
+
+- Back Screen
+    - Go Over
+    - Go Under
+    - Switch
+
+- Flare Screen
+    - Go Over
+    - Go Under
+    - Switch
+
+- Transition Defense
+    - Auto
+    - No Threes
+    - Wall Up
+
+- Help Defense Perimeter
+    - Options not listed (yet).
+
+- Help Defense Post Up
+    - Options not listed (yet).
+
 ---
 
 Happy managing, and let's make this season and those in the future ones to remember! 🌟
