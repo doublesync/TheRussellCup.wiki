@@ -66,7 +66,7 @@ A player can only backtrack if they have another offer to accept, and the time l
 - Players will receive a 10% signing bonus for staying with the Bird Right's team.
 
 #### Who's eligible?
-- Players who were drafted to the season.
+- Players who were drafted & have not been traded from the team.
 - Players who have been on the team for two seasons.
 
 ### Waiver Order
