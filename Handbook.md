@@ -51,9 +51,6 @@ There are some trade rules to keep in mind.
 - Teams may not sign rookies as they must play a mandatory season in the Surge league.
 
 ### Free Agency
-# Free Agency
-
-Congratulations to those who were drafted, and hey, if you weren't, you could potentially find a spot in free agency! Free Agency begins at 12PM EST.
 
 ### ⏳ Backtracking Accepted Offers
 
@@ -64,6 +61,13 @@ Players can backtrack on an accepted offer under certain conditions, based on th
 - **9+ hours apart:** The player has 8 hours to backtrack.
 
 A player can only backtrack if they have another offer to accept, and the time limit depends on the time zone difference between the two managers.
+
+### Bird Rights
+- Players will receive a 10% signing bonus for staying with the Bird Right's team.
+
+#### Who's eligible?
+- Players who were drafted to the season.
+- Players who have been on the team for two seasons.
 
 ### Waiver Order
 - Mid-season player creations can be 'claimed.' This means that they don't have a choice in team. Priority for claims depends on the current waiver order.
