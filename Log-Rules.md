@@ -19,6 +19,19 @@ Logs encourage a manager's team to play a certain way, and we want to make sure 
 ### 🎯 **Touches**:
 - **Max Limit:** A player's 'Touches' may not exceed **90** unless they have won a **major award**. Let's share the ball and keep the team spirit alive!
 
+### 📢 **Important Announcement: Log and Matchup Deadlines** 📢
+
+Attention all teams:
+
+- **Team logs must be submitted by the deadline** (usually **1 PM**).
+- **Matchups must also be submitted by the deadline**.
+
+⏰ **If logs or matchups are not submitted on time, they will NOT be input by the roster team under any circumstances**.
+
+🚨 **Warning**: If you purposefully wait until the last minute to submit logs, we can tell. Your logs **will NOT be input** if this behavior is detected.
+
+Stay on top of your submissions to keep the league running smoothly!
+
 # ⚙️ Defensive Settings
 
 > This is a main league feature only.
