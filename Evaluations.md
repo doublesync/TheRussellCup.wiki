@@ -4,19 +4,18 @@
 Manager points are like a **performance score**. By winning games, developing players, and making good trades, managers earn points. These points determine their salary, contract renewals, and even if they keep their job! It's a way to track how well managers are doing throughout the season. Managers are re-evaluated **each season** based on their points.
 
 ### Team Performance
-- Wins (W): +5 points per win
+- Wins (W): +4 points per win
 - Losses (L): -2 points per loss
 - Playoff Appearance (PA): +10 points for reaching playoffs
 - Finals Appearance (FA): +10 points for reaching championship series
 - Championship Win (CW): +25 points for winning the championship
 - Losing Season (LS): -10 points for finishing with a negative win-loss record
 - Swept in Playoffs (SP): -5 points for losing a playoff series without winning any games
-- Missing the Playoffs (MPL): -5 points for totally missing the playoffs.
+- Missing the Playoffs (MPL): -10 points for totally missing the playoffs.
 
 ### Management Decisions
-- Good Trade: +5 points (decided by evaluation committee)
-- Bad Trade: -5 points (decided by evaluation committee)
-- Active Management: +5 points (decided by evaluation committee)
+- Made Good/Neutral Trades: +15 points (decided by evaluation committee)
+- Made Detrimental Trades: -15 points (decided by evaluation committee)
 
 ## Evaluation Process
 - At the end of the season, managers' points are calculated based on their performance across all metrics.
