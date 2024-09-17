@@ -12,6 +12,8 @@
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
 | Miami Heat | Tenn Chayn |
+| Oklahoma City Thunder | Klub Bobert |
+| Houston Rockets | Kentrell Walker |
 
 ### Waitlisted Managers
 - We do not waitlist managers anymore, we choose from the best available.
