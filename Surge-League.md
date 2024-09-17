@@ -6,7 +6,7 @@ Here are our current teams & managers for this season.
 - **Detroit Pistons** | Raito Kanashimi
 - **Golden State Warriors** | Demantri Johnson
 - **Orlando Magic** | AC Abass III
-- **Charlotte Hornets** | Rasheed Green
+- **Charlotte Hornets** | 
 
 
 
