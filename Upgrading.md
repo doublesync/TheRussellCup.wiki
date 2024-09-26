@@ -14,3 +14,6 @@ You can obviously upgrade attributes and badges manually by choosing which items
 # Weighted Attributes
 - Some attributes have a surcharge/interest you must pay on top of the base price.
 - Some may also be discounted as well.
+
+# Legend Badges
+Information coming soon on these.
