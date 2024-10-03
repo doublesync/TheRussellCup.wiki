@@ -4,14 +4,14 @@
 
 |  Team  | Manager  |
 | :------------: | :------------: |
-| San Antonio Spurs  | Archie Hermann  |
+| San Antonio Spurs  | AC Abass III |
 | Minnesota Timberwolves | PJ Irving |
-| Los Angeles Clippers | Miles Winston |
-| Los Angeles Lakers | Jay Lus |
+| Los Angeles Clippers | Jaxon James Ridel Jr. |
+| Los Angeles Lakers | Billy King Jr. |
 | Washington Wizards | DC Kelly Jr. |
 | Phoenix Suns | Toa Brown |
 | Toronto Raptors | Leo Gagnon |
-| Miami Heat | Tenn Chayn |
+| Miami Heat | Kenan Kurt |
 | Memphis Grizzlies | Klub Bobert |
 | Houston Rockets | Kentrell Walker |
 
