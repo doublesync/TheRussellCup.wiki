@@ -35,7 +35,7 @@ In the next season, their MP will **reset to 50 points**. This gives them a fres
 * Encourages active participation and informed decision-making.
 
 ## Ownership
-Each team has ownership they need to tend to. Each owner has their own importances. Meeting or not meeting those importances could be the difference in 2-10 Manager Points. You can see our current [ownership information](https://docs.google.com/spreadsheets/d/14w2L1kSfNrw2BWuaHjfnImSzoaaGN20jp_VGTVJQksg/edit?usp=sharing) in Google Sheets.
+Each team has ownership they need to tend to. Each owner has their own importances. Meeting or not meeting those importances could be the difference in 2-10 Manager Points. You can see our current [ownership information](https://docs.google.com/spreadsheets/d/1bDxHNuVN7tf-28hLA2cfH5f1iUZHCJ6-kFC60HPsrYM/edit?usp=sharing) in Google Sheets.
 
 If you have 3 stars in revenue, your manager points will either increase or decrease by 6 points, depending on your performance in that area. The 3 stars double the impact on your points.
 
