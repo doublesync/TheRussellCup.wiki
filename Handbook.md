@@ -17,7 +17,17 @@ Each trade will require approval from administrators. Approval isn’t based on 
 There are some trade rules to keep in mind.
 - A free agent that has just signed with a team cannot be traded until after Week 4.
 - Draft picks can only be traded two years in advance.
-- There are no pick swaps, but there are pick protections.
+
+### **🚨 Trading Over The Cap 🚨**
+
+We’re excited to introduce **more trade leniency** to The Russell Cup, giving managers greater flexibility with their roster moves! Starting immediately, managers will now be able to:
+
+- **Trade players within 100 SP of each other's salary** without having to worry about strict matching rules!
+  
+However, please note:  
+- If a trade **goes over the salary cap**, you will be **docked 5 Manager Points** to balance the league. 
+
+This change is designed to give you more creative control over your team while keeping the league competitive. Let the trading begin! 🔥 #TheRussellCup #TradeAlert #NewEra
 
 
 ## Contracts
