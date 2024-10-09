@@ -27,7 +27,7 @@ We’re excited to introduce **more trade leniency** to The Russell Cup, giving 
 However, please note:  
 - If a trade **goes over the salary cap**, you will be **docked 5 Manager Points** to balance the league. 
 
-This change is designed to give you more creative control over your team while keeping the league competitive. Let the trading begin! 🔥 #TheRussellCup #TradeAlert #NewEra
+This change is designed to give you more creative control over your team while keeping the league competitive. Let the trading begin! 🔥
 
 
 ## Contracts
