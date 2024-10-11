@@ -7,9 +7,6 @@
 - Earning limits are validated when there is an attempted payment, so you won't be able to receive a payment if you have already earned too much money.
 - Players can still complete jobs for XP if they have surpassed their SP limit; the value paid in XP should be 70% more than the value would have been in SP form. You can calculate that [here](https://www.calculateme.com/math/percent-change/70-percent-more-than-50).
 
-**Why can I only earn 1,620SP each season?**
-> It's equivalent to half of the money you'd earn on a supermax contract.
-
 # Media Grades
 Each game week, job leaders will go through their channel and grade each post. At the end of the game week, staff members with payment privileges will payout based on the grades.
 - A Grade (Excellent): 45 SP
