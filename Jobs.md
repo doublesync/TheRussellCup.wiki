@@ -48,11 +48,11 @@ These are jobs that will pay you SP to complete (to purchase attributes, and bad
     - This jobs requires you to create media about ongoing events in the league. There are five different media 
       companies you can work for. Job leaders will decide on weekly topics you should base your media on.
 
-        - ESPN (anyone can join, mostly for graphics)
-        - ESPN+ (quality ESPN members can apply/join)
-        - StatMuse (anyone can join, mostly for statistics)
-        - RealGM (anyone can join, mostly for articles)
-        - Uninterrupted (quality RealGM members can apply/join)
+        - ESPN (Anyone can join, mostly for graphics)
+        - ESPN+ (Quality ESPN members can apply/join)
+        - GPT News (AI generated content based on league storylines)
+        - Quick ESPN's (quick prompts with chances for high earnings)
+        - Media Engaging (reactions, starting threads on people's media posts are good ways to earn cash too)
 
     - Media posts can be displayed on our website using [markdown](https://www.markdownguide.org/cheat-sheet/) which has an easy-to-understand syntax. If you have formatted text using Discord, you have used some parts of Markdown.
 
