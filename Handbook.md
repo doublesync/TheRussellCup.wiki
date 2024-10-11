@@ -28,6 +28,13 @@ However, please note:
 - If a trade **goes over the salary cap**, you will be **docked 5 Manager Points** to balance the league.
 - If you are above the salary cap already, you cannot trade players with salary differences.
 
+### Leftover Salary Cap  
+If your team hasn't fully used up the salary cap, you have extra space to make trades that go over the cap.
+
+#### Example  
+- Current Salary Cap Used: 1180/1200  
+- Remaining Space for Trades: 120 SP (the difference between your used cap and the max).
+
 This change is designed to give you more creative control over your team while keeping the league competitive. Let the trading begin! 🔥
 
 
