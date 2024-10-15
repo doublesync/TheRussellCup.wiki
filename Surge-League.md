@@ -3,6 +3,7 @@ Surge is our development league. Players who aren't drafted will likely end up h
 # Current Season
 Here are our current teams & managers for this season.
 
+| Team | Manager |
 | **Detroit Pistons** | Raito Kanashimi | 
 | **Golden State Warriors** | SilentDreamerz | 
 | **Orlando Magic** | AC Abass III | 
