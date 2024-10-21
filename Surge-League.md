@@ -3,8 +3,8 @@ Surge is our development league. Players who aren't drafted will likely end up h
 # Current Season
 Here are our current teams & managers for this season.
 
-- **Detroit Pistons** | Raito Kanashimi
-- **Golden State Warriors** | SilentDreamerz
+- **Detroit Pistons** | LaMarw Jackson
+- **Golden State Warriors** | Isaiah Wilson
 - **Orlando Magic** | AC Abass III
 - **Charlotte Hornets** | Zaire Cape
 
