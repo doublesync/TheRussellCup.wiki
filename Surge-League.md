@@ -5,7 +5,7 @@ Here are our current teams & managers for this season.
 
 - **Detroit Pistons** | LaMarw Jackson
 - **Golden State Warriors** | Isaiah Wilson
-- **Orlando Magic** | AC Abass III
+- **Orlando Magic** | Errol Farooq
 - **Charlotte Hornets** | Zaire Cape
 
 
