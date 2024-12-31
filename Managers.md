@@ -2,21 +2,4 @@
 
 ## Manager List
 
-|  Team  | Manager  |
-| :------------: | :------------: |
-| San Antonio Spurs  | AC Abass III |
-| Minnesota Timberwolves | PJ Irving |
-| Los Angeles Clippers | Jaxon James Ridel Jr. |
-| Los Angeles Lakers | Billy King Jr. |
-| Washington Wizards | DC Kelly Jr. |
-| Phoenix Suns | Toa Brown |
-| Toronto Raptors | Leo Gagnon |
-| Miami Heat | Kenan Kurt |
-| Memphis Grizzlies | Klub Bobert |
-| Houston Rockets | Kentrell Walker |
-
-### Waitlisted Managers
-- We do not waitlist managers anymore, we choose from the best available.
-
-## Ownership Information
-Here is our [ownership sheet](https://docs.google.com/spreadsheets/d/14w2L1kSfNrw2BWuaHjfnImSzoaaGN20jp_VGTVJQksg/edit?usp=sharing).
+You can view our current manager list/s in the "teams" channel in our Discord server.
