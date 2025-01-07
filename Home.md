@@ -6,6 +6,3 @@
 ## Modules
 Click on a module below to see information respective to it's topic.
 - [Getting Started](https://github.com/doublesync/TheRussellCup/wiki/Getting-Started)
-- [Style Guide](https://github.com/doublesync/TheRussellCup/wiki/Style-Guide)
-- [Technology](https://github.com/doublesync/TheRussellCup/wiki/Technology)
-- [Current Season](https://github.com/doublesync/TheRussellCup/wiki/Current-Season)
