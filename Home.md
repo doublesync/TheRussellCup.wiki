@@ -3,6 +3,6 @@
 ## [The Russell Cup](https://rcup.live)
 [<img style="padding: 5px;" src="https://static.wikia.nocookie.net/shingekinokyojin/images/4/42/Discord_button.png/revision/latest?cb=20170314211136" alt="Join us on discord" height="32" />](https://discord.gg/hCn3uSfDWX)
 
-## Modules
+## User Guide
 Click on a module below to see information respective to it's topic.
 - [Getting Started](https://github.com/doublesync/TheRussellCup/wiki/Getting-Started)
