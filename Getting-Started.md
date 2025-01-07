@@ -17,11 +17,4 @@ For a deeper dive into specific aspects, explore our comprehensive resources.
 * **[Seasons](https://github.com/doublesync/TheRussellCup/wiki/Seasons):** View our official season process.
 * **[Veteran Years](https://github.com/doublesync/TheRussellCup/wiki/Veteran-Years):** View our regression system.
 
-**Website Resources**
-
-We use these handy tools for scheduling and draft lotteries.
-
-* **[Fantasy Football Guys](https://www.footballguys.com/schedulemaker):** We use this website to generate season schedules.
-* **[Draft Lottery Simulator](https://www.fantasydraftlottery.com/):** We use this website to generate draft lottery results. 
-
 Get ready to craft a legend and lead your team to championship glory!
