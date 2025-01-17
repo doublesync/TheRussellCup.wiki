@@ -16,7 +16,7 @@ Each trade will require approval from administrators. Approval isn’t based on 
 ### Trade Restrictions
 There are some trade rules to keep in mind.
 - A free agent that has just signed with a team cannot be traded until after Week 4.
-- A free agent cannot be traded until they have played 3 games
+- A free agent cannot be traded until they have played at least 3 games
 - Draft picks can only be traded two years in advance.
 
 ### **🚨 Trading Over The Cap 🚨**
