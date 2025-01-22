@@ -6,6 +6,6 @@ You can view our current manager list/s in the "teams" channel in our Discord se
 
 ## Manager Hiring
 
-General Manager hiring is decided by the TRC board. Priority is given to Surge managers and users with at least a season of experience in an Assistant GM position.
+General Manager hiring is decided by the TRC board. Priority is given to Surge managers and users with at least a season of experience in an Assistant Manager position.
 
 Assisant Manager hiring is decided the team's General Manager.
